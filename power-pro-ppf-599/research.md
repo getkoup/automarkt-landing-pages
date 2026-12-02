@@ -10,12 +10,13 @@ Created 2026-12-02. Local build; not published yet.
 - Instagram: https://www.instagram.com/power_pro_studios/ · Google listing: https://share.google/DI2ra1Foxu9KYxyn5
 
 ## Structure
-- Copies the section structure of `dapper-pros-ppf-499` (sticky top bar, hero with offer + form card, mobile install photo, 3-item proof strip, 3 coverage cards, dark "roads" section, offer spotlight, CTA bar, why-film banner + 4 points, reviews marquee, 4 steps, CTA bar, FAQ, final CTA, footer, fixed mobile CTA).
+- Copies the section structure of `dapper-pros-ppf-499` (sticky top bar, hero with offer + form card, mobile install photo, 3-item proof strip, 3 coverage cards, dark "roads" section, offer spotlight, CTA bar, why-film banner + 4 points, reviews marquee, 4 steps, CTA bar, FAQ, final CTA, footer, sticky mobile "Claim My Offer · $599" button that hides while the form card is on screen).
 - Code is copied into this folder; nothing references the Dapper folder.
 
 ## Content source
-- PPF copy paraphrased from https://www.powerprostudios.com/paint-protection-film (fetched 2026-12-02): transparent urethane film; self-healing (minor scratches/swirls disappear with heat); virtually invisible; protects against rock chips, road salt, insect acids and minor abrasions; certified technicians; surface prep; no bubbles, seams or edges; preserves factory finish and resale value.
-- Colorado road copy (I-25, E-470, winter de-icer) is general local context, not a client claim.
+- PPF copy paraphrased from https://www.powerprostudios.com/paint-protection-film (fetched 2026-12-02): transparent urethane film; virtually invisible; protects against rock chips, road salt, insect acids and minor abrasions; certified technicians; surface prep; no bubbles, seams or edges; preserves factory finish and resale value.
+- Per client request (2026-12-02): never mention self-healing film anywhere on the page; benefits used instead are rock chip protection, salt/bug-acid resistance and near-invisible finish.
+- Colorado road copy (highways, mountain runs, winter de-icer) is general local context, not a client claim. Do not name specific highways (I-25, E-470 removed per client request).
 
 ## Brand / design
 - Logo `media/logo.png` (chrome lettering, navy outline, blue "STUDIOS" badge) copied from `power-pro-ceramic-coating-599/assets`.
