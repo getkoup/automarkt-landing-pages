@@ -29,3 +29,7 @@ netlify deploy --prod --no-build --dir dist --site fc33c857-1723-4ed0-9608-fc03f
 ```
 
 `build.mjs` copies only the page HTML, styles, scripts, and image assets referenced in the HTML. It does not publish research, tracking notes, GHL styling previews, or local QA tooling. The source `index.html` remains usable as a plain static file without a build.
+
+## /front-bumper/ route (added 2026-12-02)
+
+`_redirects` (packaged by `build.mjs`) proxies `powerpro.getkoup.com/front-bumper/*` to the separate Netlify project `power-pro-ppf-599` (https://power-pro-ppf-599.netlify.app), whose source is the `power-pro-ppf-599` folder. `/fornt-bumper` (the spelling the user first asked for) 301-redirects to `/front-bumper/`. No files are shared between the folders; only the URL is referenced.
