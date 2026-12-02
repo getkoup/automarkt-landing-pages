@@ -1,0 +1,5 @@
+# Front bumper PPF page lives in its own folder/Netlify project (power-pro-ppf-599)
+# and is served on this domain at /front-bumper/ through a proxy.
+/fornt-bumper/*  /front-bumper/:splat  301
+/fornt-bumper    /front-bumper/        301
+/front-bumper/*  https://power-pro-ppf-599.netlify.app/:splat  200!
