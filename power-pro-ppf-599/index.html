@@ -133,7 +133,7 @@ h1,h2,h3{line-height:1.06;letter-spacing:-.025em;font-weight:700}
 .form-slot.is-ready{min-height:0}
 .form-card:has(.form-slot){padding-bottom:12px}
 .ghl-form-frame{position:relative;z-index:1;display:block;width:100%;height:376px;min-height:376px;overflow:hidden;border:0;border-radius:4px;background:transparent;color-scheme:normal}
-@media(max-width:560px){.form-slot,.ghl-form-frame{min-height:392px}}
+@media(max-width:560px){.form-slot,.ghl-form-frame{min-height:460px}}
 .form-loading{position:absolute;inset:0;display:flex;flex-direction:column;gap:14px;transition:opacity .3s}
 .form-slot.is-ready .form-loading{opacity:0;visibility:hidden}
 .form-fallback{position:absolute;left:0;right:0;bottom:0;font-size:.82rem;color:var(--on-dark-muted);text-align:center;opacity:0;transition:opacity .3s}
@@ -330,11 +330,12 @@ h1,h2,h3{line-height:1.06;letter-spacing:-.025em;font-weight:700}
   .photo-banner img{height:220px}
   .section{padding:60px 0}
   .topbar img{height:36px}
-  body{padding-bottom:calc(108px + env(safe-area-inset-bottom,0px))}
-  .mobile-offer-cta{display:grid;gap:7px;position:fixed;inset:auto 0 0;z-index:60;padding:10px 18px calc(12px + env(safe-area-inset-bottom,0px));background:rgba(10,11,13,.8);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border-top:1px solid rgba(255,255,255,.1);box-shadow:0 -10px 30px rgba(0,0,0,.3);color:var(--on-dark-muted);text-align:center}
-  .mobile-offer-cta>span{font-size:.78rem;font-weight:500;letter-spacing:.03em}
-  .mobile-offer-cta strong{color:#fff}
-  .mobile-offer-cta .btn{width:100%;min-height:50px;font-size:1.05rem}
+  body{padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+  /* Sticky mobile button: floating glass pill, slides away while the form card is on screen */
+  .mobile-offer-cta{display:block;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(12px + env(safe-area-inset-bottom,0px));background:linear-gradient(to top,rgba(10,11,13,.85),rgba(10,11,13,.55) 70%,rgba(10,11,13,0));backdrop-filter:blur(14px) saturate(170%);-webkit-backdrop-filter:blur(14px) saturate(170%);transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .35s}
+  .mobile-offer-cta.is-hidden{transform:translateY(110%);opacity:0;pointer-events:none}
+  .mobile-offer-cta .btn{display:flex;width:100%;min-height:56px;justify-content:space-between;padding:8px 8px 8px 24px;font-size:1.06rem;box-shadow:0 12px 30px rgba(0,87,225,.5),inset 0 1px 0 rgba(255,255,255,.3)}
+  .mobile-offer-cta .btn em{font-style:normal;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);font-weight:700;font-size:.98rem}
 }
 @media(max-width:640px){
   .steps,.why-points{grid-template-columns:1fr}
@@ -378,12 +379,12 @@ h1,h2,h3{line-height:1.06;letter-spacing:-.025em;font-weight:700}
     <div class="hero-copy">
       <span class="badge rise"><i class="pulse" aria-hidden="true"></i>Northglenn, CO · Limited offer</span>
       <h1 class="rise"><span class="ti-text">Front Bumper PPF</span></h1>
-      <p class="tagline rise">An invisible, self-healing shield for the part of your car that takes the most rock chips.</p>
+      <p class="tagline rise">An invisible shield for the part of your car that takes the most rock chips.</p>
       <div class="price rise"><b>$599</b><span class="price-tag">Front bumper PPF<br><em>installed in our studio</em></span></div>
       <div class="hero-panel glass rise">
         <ul class="hero-points" aria-label="Offer inclusions">
           <li><span class="tick">✓</span>Full front bumper</li>
-          <li><span class="tick">✓</span>Self-healing film</li>
+          <li><span class="tick">✓</span>Rock chip protection</li>
           <li><span class="tick">✓</span>No bubbles, seams or lifted edges</li>
         </ul>
         <div class="hero-rating"><span class="stars" aria-label="Rated 4.8 out of 5 on Google"><svg viewBox="0 0 24 24"><path d="M12 2l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L12 15.8 6.4 19l1.4-6.2L3 8.5l6.4-.6z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L12 15.8 6.4 19l1.4-6.2L3 8.5l6.4-.6z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L12 15.8 6.4 19l1.4-6.2L3 8.5l6.4-.6z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L12 15.8 6.4 19l1.4-6.2L3 8.5l6.4-.6z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L12 15.8 6.4 19l1.4-6.2L3 8.5l6.4-.6z"/></svg></span><span><strong>4.8</strong> · 179 Google reviews</span></div>
@@ -436,7 +437,7 @@ h1,h2,h3{line-height:1.06;letter-spacing:-.025em;font-weight:700}
     </div>
     <div class="proof-item reveal reveal-d1">
       <span class="proof-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5zm-1.2 13.5-3.2-3.2 1.4-1.4 1.8 1.8 4.6-4.6 1.4 1.4z"/></svg></span>
-      <p><strong>Self-healing urethane film</strong>Minor scratches and swirls disappear with heat</p>
+      <p><strong>Rock chip protection</strong>Road debris hits the film, not your paint</p>
     </div>
     <div class="proof-item reveal reveal-d2">
       <span class="proof-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 9v11h20V9L12 3zm0 2.3 8 4.8V18H4V10.1l8-4.8zM9 12h6v2H9v-2zm0 3h6v2H9v-2z"/></svg></span>
@@ -460,9 +461,9 @@ h1,h2,h3{line-height:1.06;letter-spacing:-.025em;font-weight:700}
         <p>Clear urethane film on your front bumper, the panel that takes the most hits. We confirm the exact fit for your vehicle before booking.</p>
       </article>
       <article class="card-light reveal reveal-d1">
-        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-2a7 7 0 1 1-7-7zm5.5-.5L13 7l6 1.5z"/></svg></div>
-        <h3>Self-healing film</h3>
-        <p>Minor scratches and swirl marks in the film disappear with heat, so the bumper keeps its shine.</p>
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 3.2 4.4 6.6 6 9.2a7 7 0 1 1-12 0C7.6 8.6 11 5.2 12 2zm0 16.5a3.5 3.5 0 0 0 3.5-3.5h-2A1.5 1.5 0 0 1 12 16.5z"/></svg></div>
+        <h3>Blocks salt and bug acids</h3>
+        <p>Shields the bumper from road salt, insect acids and minor abrasions that dull and etch paint over time.</p>
       </article>
       <article class="card-light reveal reveal-d2">
         <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5c-5 0-9 4.5-10 7 1 2.5 5 7 10 7s9-4.5 10-7c-1-2.5-5-7-10-7zm0 11.5A4.5 4.5 0 1 1 16.5 12 4.5 4.5 0 0 1 12 16.5zm0-7A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5z"/></svg></div>
@@ -488,7 +489,7 @@ h1,h2,h3{line-height:1.06;letter-spacing:-.025em;font-weight:700}
     <div class="threats">
       <div class="threat glass reveal">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18v2H3zm2.2-4.8 4.1-8.3c.3-.6 1-.9 1.6-.6l.4.2c.6.3.9 1 .6 1.6l-3.5 8.6H5.9c-.5 0-.9-.6-.7-1.5zm7.6 1.5 3.2-7.9c.2-.6.9-.9 1.5-.6l.4.2c.6.3.8.9.6 1.5l-2.4 6.8z"/></svg>
-        <div><h3>Rock chips</h3><p>I-25, E-470 and the mountain runs throw gravel and sand all year. Film takes the strike before your clear coat does.</p></div>
+        <div><h3>Rock chips</h3><p>Highways and mountain runs throw gravel and sand all year. Film takes the strike before your clear coat does.</p></div>
       </div>
       <div class="threat glass reveal reveal-d1">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 3.2 4.4 6.6 6 9.2a7 7 0 1 1-12 0C7.6 8.6 11 5.2 12 2zm0 16.5a3.5 3.5 0 0 0 3.5-3.5h-2A1.5 1.5 0 0 1 12 16.5z"/></svg>
@@ -512,7 +513,7 @@ h1,h2,h3{line-height:1.06;letter-spacing:-.025em;font-weight:700}
       <div class="offer-line">Only <strong class="ti-text">$599</strong></div>
       <div class="offer-inclusions" aria-label="Package inclusions">
         <span><i class="tick">✓</i>Front bumper PPF</span>
-        <span><i class="tick">✓</i>Self-healing film</span>
+        <span><i class="tick">✓</i>Rock chip protection</span>
         <span><i class="tick">✓</i>Surface prep included</span>
         <span><i class="tick">✓</i>Certified installers</span>
       </div>
@@ -547,8 +548,8 @@ h1,h2,h3{line-height:1.06;letter-spacing:-.025em;font-weight:700}
     </figure>
     <div class="why-points">
       <div class="card-light reveal">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-2a7 7 0 1 1-7-7zm5.5-.5L13 7l6 1.5z"/></svg>
-        <h3>Self healing</h3><p>Minor scratches and swirl marks in the film disappear with heat.</p>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 3.2 4.4 6.6 6 9.2a7 7 0 1 1-12 0C7.6 8.6 11 5.2 12 2zm0 16.5a3.5 3.5 0 0 0 3.5-3.5h-2A1.5 1.5 0 0 1 12 16.5z"/></svg>
+        <h3>Resists stains</h3><p>Insect acids and road salt land on the film instead of etching your paint.</p>
       </div>
       <div class="card-light reveal reveal-d1">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5zm-1.2 13.5-3.2-3.2 1.4-1.4 1.8 1.8 4.6-4.6 1.4 1.4z"/></svg>
@@ -648,8 +649,8 @@ h1,h2,h3{line-height:1.06;letter-spacing:-.025em;font-weight:700}
         <div class="a">An advanced, transparent urethane film applied directly to your paint. It shields against rock chips, road salt, insect acids and minor abrasions while staying virtually invisible.</div>
       </details>
       <details class="card-light reveal">
-        <summary>Is the film really self healing?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5h2v14h-2z"/><path d="M5 11h14v2H5z"/></svg></summary>
-        <div class="a">Yes. Minor scratches and swirl marks in the film disappear with heat. Deep gouges are a different story, though the film still takes that hit instead of your paint.</div>
+        <summary>Will I be able to see the film?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5h2v14h-2z"/><path d="M5 11h14v2H5z"/></svg></summary>
+        <div class="a">Barely. The film is transparent and applied without bubbles, seams or edges, so your bumper keeps its original look and shine.</div>
       </details>
       <details class="card-light reveal">
         <summary>Can I add ceramic coating on top?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5h2v14h-2z"/><path d="M5 11h14v2H5z"/></svg></summary>
@@ -689,9 +690,8 @@ h1,h2,h3{line-height:1.06;letter-spacing:-.025em;font-weight:700}
   </div>
 </footer>
 
-<aside class="mobile-offer-cta" aria-label="Front bumper PPF offer">
-  <span>Front Bumper PPF <strong>· $599</strong></span>
-  <a class="btn" href="#quote">Claim My $599 Offer</a>
+<aside class="mobile-offer-cta" id="mobile-cta" aria-label="Front bumper PPF offer">
+  <a class="btn" href="#quote">Claim My Offer<em>$599 <span aria-hidden="true">→</span></em></a>
 </aside>
 
 <script>
@@ -708,6 +708,14 @@ h1,h2,h3{line-height:1.06;letter-spacing:-.025em;font-weight:700}
       entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
     }, { rootMargin: '0px 0px -8% 0px', threshold: .12 });
     items.forEach(function(el){ io.observe(el); });
+  }
+
+  // Mobile sticky button: hide it while most of the form card is on screen, show it everywhere else.
+  var cta = document.getElementById('mobile-cta'), card = document.getElementById('quote');
+  if (cta && card && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function(entries){
+      cta.classList.toggle('is-hidden', entries[0].intersectionRatio >= .6);
+    }, { threshold: [0, .6, 1] }).observe(card);
   }
 
   // Duplicate review cards so the marquee loops seamlessly.
