@@ -1,0 +1,229 @@
+/* SHINE SQUAD — $599 HIGHWAY PROTECTION PACKAGE (PPF) — COMPLETE REPLACEMENT FORM CSS.
+   Select ALL existing form Custom CSS and replace it with this entire file.
+   Paste CSS only, without <style> tags, then Save and Publish.
+   Designed for the page's white frosted-glass form card: transparent wrappers,
+   light glass fields with dark text, black uppercase Montserrat labels,
+   an orange focus ring and a Shine Squad orange pill button with a soft sheen.
+   Fields, validation, consent, CAPTCHA and native submission stay intact. */
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Source+Sans+3:wght@400;600&display=swap");
+:root {
+  --ss-display: "Montserrat", "Arial Black", Arial, sans-serif;
+  --ss-body: "Source Sans 3", "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --ss-ink: #0E0E10;
+  --ss-text: #1D1B19;
+  --ss-muted: #5F5952;
+  --ss-placeholder: #8A837B;
+  --ss-field: rgba(255, 255, 255, .72);
+  --ss-field-focus: #FFFFFF;
+  --ss-border: rgba(14, 14, 16, .14);
+  --ss-orange: #F57C18;
+  --ss-orange-hi: #FF9A3D;
+  --ss-orange-deep: #D9650A;
+  --ss-orange-text: #B05200;
+  --ss-radius: 12px;
+}
+html, body {
+  margin: 0 !important;
+  background: transparent !important;
+}
+.hl-app, .hl_form-builder--main, .ghl-form-wrap, #_builder-form {
+  background: transparent !important;
+  color: var(--ss-text);
+  font-family: var(--ss-body) !important;
+}
+.hl_form-builder--main { padding: 0 !important; }
+.ghl-form-wrap, #_builder-form {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+#_builder-form .fields-container {
+  margin: 0 !important;
+  padding: 0 !important;
+  gap: 0 !important;
+}
+#_builder-form .form-field-wrapper {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  flex-basis: 100% !important;
+  margin: 0 0 14px !important;
+  padding: 0 !important;
+}
+#_builder-form .form-builder--item {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+/* Labels: small black uppercase, like the page's headings. */
+#_builder-form label, #_builder-form .field-label {
+  color: var(--ss-ink) !important;
+  font-family: var(--ss-display) !important;
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+  letter-spacing: .08em !important;
+  line-height: 1.5 !important;
+  text-transform: uppercase !important;
+}
+#_builder-form .field-label {
+  display: block !important;
+  margin-bottom: 6px !important;
+}
+#_builder-form .field-label * {
+  color: inherit !important;
+  font: inherit !important;
+  letter-spacing: inherit !important;
+  text-transform: inherit !important;
+}
+/* Required asterisk in brand orange. */
+#_builder-form .field-label .required, #_builder-form label .text-danger {
+  color: var(--ss-orange-deep) !important;
+}
+/* Consent / checkbox text stays normal case and readable. */
+#_builder-form .terms-and-conditions, #_builder-form .terms-and-conditions *,
+#_builder-form .option label, #_builder-form .checkbox-container label {
+  color: var(--ss-muted) !important;
+  font-family: var(--ss-body) !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.55 !important;
+  text-transform: none !important;
+}
+/* Strong enough to override GHL's generated text-input rules. */
+html body #_builder-form .form-builder--item input[type]:is([type="text"], [type="email"], [type="tel"], [type="number"], [type="url"], [type="date"], [type="search"]),
+html body #_builder-form .form-builder--item textarea,
+html body #_builder-form .form-builder--item select {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 50px !important;
+  padding: 12px 14px !important;
+  background: var(--ss-field) !important;
+  color: var(--ss-text) !important;
+  border: 1px solid var(--ss-border) !important;
+  border-radius: var(--ss-radius) !important;
+  box-shadow: inset 0 1px 2px rgba(14, 14, 16, .05), 0 1px 0 rgba(255, 255, 255, .9) !important;
+  font: 400 16px/1.5 var(--ss-body) !important;
+  caret-color: var(--ss-orange);
+  transition: border-color .2s, background-color .2s, box-shadow .2s;
+}
+#_builder-form textarea { min-height: 110px !important; resize: vertical; }
+#_builder-form select option { background: #FFFFFF; color: var(--ss-text); }
+#_builder-form input::placeholder, #_builder-form textarea::placeholder {
+  color: var(--ss-placeholder) !important;
+  font: inherit !important;
+  opacity: 1 !important;
+}
+html body #_builder-form .form-builder--item input:hover,
+html body #_builder-form .form-builder--item textarea:hover,
+html body #_builder-form .form-builder--item select:hover {
+  border-color: rgba(245, 124, 24, .5) !important;
+}
+html body #_builder-form .form-builder--item input:focus,
+html body #_builder-form .form-builder--item textarea:focus,
+html body #_builder-form .form-builder--item select:focus {
+  outline: none !important;
+  border-color: var(--ss-orange) !important;
+  background: var(--ss-field-focus) !important;
+  box-shadow: 0 0 0 4px rgba(245, 124, 24, .18) !important;
+}
+html body #_builder-form .form-builder--item input[type]:-webkit-autofill {
+  -webkit-text-fill-color: var(--ss-text) !important;
+  -webkit-box-shadow: 0 0 0 1000px #FFF8F1 inset !important;
+  caret-color: var(--ss-orange);
+}
+/* Preserve the native phone flag and country-code controls. */
+#_builder-form .iti { width: 100% !important; }
+html body #_builder-form .form-builder--item .iti--allow-dropdown:not(.iti--separate-dial-code):not(.iti--show-selected-dial-code) input[type="tel"] {
+  padding-left: 54px !important;
+}
+html body #_builder-form .form-builder--item .iti--separate-dial-code input[type="tel"],
+html body #_builder-form .form-builder--item .iti--show-selected-dial-code input[type="tel"] {
+  padding-left: 104px !important;
+}
+#_builder-form .iti__selected-dial-code { color: var(--ss-text) !important; }
+#_builder-form .iti__arrow { border-top-color: var(--ss-muted) !important; }
+#_builder-form .iti__arrow--up { border-bottom-color: var(--ss-muted) !important; border-top-color: transparent !important; }
+.iti__country-list, .iti__dropdown-content {
+  background: #FFFFFF !important;
+  color: var(--ss-text) !important;
+  border-color: var(--ss-border) !important;
+  border-radius: var(--ss-radius) !important;
+  box-shadow: 0 12px 30px rgba(14, 14, 16, .14) !important;
+}
+.iti__country.iti__highlight, .iti__country:hover { background: #FFF1E4 !important; }
+#_builder-form input[type="checkbox"], #_builder-form input[type="radio"] {
+  accent-color: var(--ss-orange);
+}
+/* Submit: Shine Squad orange pill, black uppercase text, soft moving sheen.
+   Shadow kept tight so the iframe edge doesn't clip it. */
+#_builder-form .form-builder--btn-submit { margin-top: 6px !important; padding-bottom: 14px !important; }
+#_builder-form button[type="submit"] {
+  position: relative !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-height: 54px !important;
+  height: auto !important;
+  padding: 14px 22px !important;
+  background: linear-gradient(180deg, var(--ss-orange-hi), var(--ss-orange)) !important;
+  color: var(--ss-ink) !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), 0 8px 16px -8px rgba(217, 101, 10, .85) !important;
+  font: 800 15px/1.3 var(--ss-display) !important;
+  letter-spacing: .06em !important;
+  text-transform: uppercase !important;
+  text-align: center !important;
+  white-space: normal !important;
+  cursor: pointer;
+  transition: transform .2s, filter .2s;
+}
+#_builder-form button[type="submit"]::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -60%;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .6), transparent);
+  transform: skewX(-20deg);
+  animation: ss-sheen 3.6s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes ss-sheen {
+  0%, 55% { left: -60%; }
+  100% { left: 130%; }
+}
+#_builder-form button[type="submit"] .button-text,
+#_builder-form button[type="submit"] .button-text * {
+  color: inherit !important;
+  font: inherit !important;
+  letter-spacing: inherit !important;
+  text-transform: inherit !important;
+}
+#_builder-form button[type="submit"] .button-text p { margin: 0 !important; }
+#_builder-form button[type="submit"]:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.07);
+}
+#_builder-form button[type="submit"]:focus-visible {
+  outline: 3px solid var(--ss-orange) !important;
+  outline-offset: 3px !important;
+}
+#_builder-form button[type="submit"]:disabled { opacity: .65 !important; cursor: wait; }
+@media (prefers-reduced-motion: reduce) {
+  #_builder-form button[type="submit"]::after { animation: none; display: none; }
+  #_builder-form button[type="submit"]:hover { transform: none; }
+}
+#_builder-form .error, #_builder-form .error-message,
+#_builder-form .hl-error, #_builder-form [role="alert"] {
+  color: #C62828 !important;
+  font-size: 12px !important;
+}
+#_builder-form a { color: var(--ss-orange-text) !important; text-underline-offset: 3px; }
