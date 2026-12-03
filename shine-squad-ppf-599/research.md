@@ -67,4 +67,4 @@ Frosted-glass cards (topbar, hero package, form card, quiz, threats, offer card,
 1. ~~GHL form for PPF~~ — `bRKceiIOFJPVb6HWbUvM`, embedded 2026-12-03.
 2. ~~Confirm the call number~~ — confirmed (970) 900-6054.
 3. Tracking (GTM / Google Ads / Meta) — none supplied yet.
-4. ~~Domain~~ — `shinesquad.getkoup.com` on Netlify project `shine-squad-ppf-599` (2026-12-03); live once the Hostinger CNAME is added (see `hosting.md`).
+4. ~~Domain~~ — `shinesquad.getkoup.com` on Netlify project `shine-squad-ppf-599` (2026-12-03); Hostinger CNAME added and HTTPS live on 2026-12-03 (see `hosting.md`).

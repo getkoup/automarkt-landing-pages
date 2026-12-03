@@ -16,6 +16,8 @@
 
 Add only this record. Don't change the nameservers or any other record. After the record resolves, Netlify issues the HTTPS certificate for `shinesquad.getkoup.com`. The Netlify URL works without the DNS record.
 
+**Status:** the user added the record on 2026-12-03. It resolves publicly, Netlify issued the Let's Encrypt certificate the same day, and http:// redirects to https://shinesquad.getkoup.com/.
+
 ## Production deploy
 
 From this folder, after the approved source has merged into `main`:
