@@ -25,7 +25,7 @@ Built 2026-12-03 from the user's request: "make same offer for shine squad, stru
 Drivers in Fort Collins / Northern Colorado (Timnath, Windsor, Loveland, Johnstown, Greeley, Berthoud are their listed service areas) who want rock-chip protection on the high-impact areas without paying for full front.
 
 ## CTA
-Quote form in the hero: GHL form `bRKceiIOFJPVb6HWbUvM` (“Highway Protection  - 599”, supplied 2026-12-03), styled by `ghl-form.css` (already applied in GHL). Confirmed submissions go to `thank-you.html`. By the user's request (2026-12-03) every CTA is a **Get My Quote** button that jumps to the form (topbar, hero, offer card, both CTA bars, quiz result, final CTA, mobile sticky button); the phone number stays only in the footer and the slow-form fallback.
+Quote form in the hero: GHL form `bRKceiIOFJPVb6HWbUvM` (“Highway Protection  - 599”, supplied 2026-12-03), styled by `ghl-form.css` (already applied in GHL). Confirmed submissions go to `thank-you.html`. By the user's request (2026-12-03) every CTA is a **Get My Quote** button that jumps to the form (topbar, hero, offer card, both CTA bars, quiz result, final CTA, mobile sticky button). The user then asked for the number back (2026-12-03), so (970) 900-6054 is the secondary action next to those buttons: header, hero, offer card, CTA bars, final CTA, a round call button in the mobile sticky bar, and the footer.
 
 ## Brand / design
 - Logo: `assets/shine-squad-logo.png`, Shine Squad's own transparent logo from their website (`framerusercontent.com/images/21BAkObTQJvkwXlpPCb2DJASVlQ.png`), with only the transparent margin trimmed. Not redrawn or recolored. Because the wings are black, it always sits on a white surface (topbar, white badge in the final CTA, footer and thank-you header).
