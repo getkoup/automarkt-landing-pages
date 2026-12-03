@@ -32,3 +32,10 @@
   to = "https://black-sheep-sunnyvale-ceramic-tint-349.netlify.app/:splat"
   status = 200
   force = true
+
+# $599 Highway Protection Package pages (folder `black-sheep-ppf-599`: /sunnyvale/ and /fremont/) live in their own Netlify project.
+[[redirects]]
+  from = "/ppf-599/*"
+  to = "https://black-sheep-ppf-599.netlify.app/:splat"
+  status = 200
+  force = true
