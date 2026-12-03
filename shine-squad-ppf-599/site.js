@@ -195,6 +195,12 @@
     });
     card.addEventListener('animationend', function (e) { if (e.animationName === 'cardFocus') card.classList.remove('is-focus'); });
 
+    document.querySelectorAll('a[href^="tel:"]').forEach(function (a) {
+      a.addEventListener('click', function () {
+        track('call_click', { cta: (a.className || 'tel').trim() });
+      });
+    });
+
     // Sticky button: hidden while most of the form card is on screen, shown everywhere else.
     var cta = document.getElementById('mobile-cta');
     if (!cta) return;
