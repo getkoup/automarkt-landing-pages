@@ -1,0 +1,8 @@
+[build]
+  command = "node build.mjs"
+  publish = "dist"
+
+# Served behind the blacksheep.getkoup.com proxy (/ppf-599/*); no pretty-URL redirects,
+# which would send visitors to the wrong host. The pages add their own trailing slash.
+[build.processing.html]
+  pretty_urls = false
