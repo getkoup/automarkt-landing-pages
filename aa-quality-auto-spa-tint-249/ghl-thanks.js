@@ -20,6 +20,7 @@
         typeof fingerprint !== 'string' || !fingerprint.trim()) return;
 
     redirected = true;
-    window.location.assign(new URL('thank-you.html', window.location.href).href);
+    // Shared, offer-free A&A thank-you page (aaquality.getkoup.com/thank-you.html, served by the $299 project).
+    window.location.assign('https://aaquality.getkoup.com/thank-you.html');
   });
 })();

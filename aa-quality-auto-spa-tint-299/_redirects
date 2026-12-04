@@ -1,2 +1,7 @@
-# The $249 tint page lives in its own Netlify project.
-/249-tint/*  https://aa-quality-auto-spa-tint-249.netlify.app/:splat  200!
+# Shared, offer-free thank-you page: the old $249 page's copy redirects here.
+/249-tint/thank-you.html  /thank-you.html  301!
+/tint/thank-you.html  /thank-you.html  301!
+# The tint offer page (currently $199) lives in its own Netlify project at a price-free path.
+# The old /249-tint/ URL redirects there (query strings such as gclid are kept).
+/249-tint/*  /tint/:splat  301!
+/tint/*  https://aa-quality-auto-spa-tint-249.netlify.app/:splat  200!
