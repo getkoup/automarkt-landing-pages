@@ -24,3 +24,7 @@ Google profile/review links are evidence and navigation links. Images/fonts and 
 - Both the hero and lower form use the same success flow. Load, resize, contact-JSON messages, malformed/unrelated messages and validation errors do not redirect. Direct thank-you visits execute only the supplied base tags; no page-side conversion event is emitted.
 - Current GHL form configuration and runtime verified read-only. No lead submitted.
 - Verification: browser checks passed at 1440px, 390px and 320px; both form success redirects passed, malformed/unrelated messages were rejected, duplicate messages navigated once, and the supplied tag configs initialized on both pages. External scripts were blocked in the local test, so no advertising events or leads were sent.
+
+## Shared thank-you page — 2026-12-04
+- `thank-you.html` on this site (https://aaquality.getkoup.com/thank-you.html) is now the single, offer-free thank-you page for both A&A pages: this $299 page and the tint offer page at `/tint/` (`aa-quality-auto-spa-tint-249`, form `egn94NzYW422dhzBVdoP`). It mentions no price or offer, so one Google Ads/GTM conversion rule on this URL counts leads from both pages.
+- `_redirects` sends the old `/249-tint/thank-you.html` and `/tint/thank-you.html` here. Same tracking IDs as before (`AW-18361539514`, `GTM-NFRKT6JQ`); none were added.
