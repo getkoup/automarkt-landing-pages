@@ -1,5 +1,6 @@
 // Package only public static page files; no framework or dependencies are needed.
-import { readFile, mkdir, rm, copyFile } from 'node:fs/promises';
+import { readFile, mkdir, rm, copyFile, cp } from 'node:fs/promises';
+import { execFileSync } from 'node:child_process';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root = dirname(fileURLToPath(import.meta.url));
@@ -15,3 +16,9 @@ for (const file of files) {
   await copyFile(resolve(root, file), destination);
 }
 console.log(`Packaged ${files.length} public files in ${output}`);
+
+// The PPF page packages itself (ppf/build.mjs), then goes under /ppf/ on the same site.
+execFileSync(process.execPath, [resolve(root, 'ppf', 'build.mjs')], { stdio: 'inherit' });
+await cp(resolve(root, 'ppf', 'dist'), resolve(output, 'ppf'), { recursive: true });
+await rm(resolve(root, 'ppf', 'dist'), { recursive: true, force: true });
+console.log('Packaged / + /thank-you.html + /ppf/');

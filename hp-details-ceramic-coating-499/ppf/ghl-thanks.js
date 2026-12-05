@@ -3,8 +3,7 @@
 //   ['set-sticky-contacts', 'embedded_iframe_<frameId>', '<frameId>', locationId, fingerprint]
 // to the parent page after a submission succeeds. Load, resize, query-param and
 // returning-visitor messages are ignored. No ad events or analytics are added.
-// Every HP page uses the brand's one thank-you page (hpdetails.getkoup.com/thank-you.html);
-// the sessionStorage key only lets that page point "Back to the offer" here.
+// Every HP page uses the brand's one thank-you page (hpdetails.getkoup.com/thank-you.html).
 (() => {
   'use strict';
   const formId = 'RmlVi43fyt8mv5nvnPfT'; // GHL form "Highway Protection Package  - 599 " 
@@ -25,7 +24,6 @@
         typeof fingerprint !== 'string' || !fingerprint.trim()) return;
 
     redirected = true;
-    try { sessionStorage.setItem('hp-thank-you-offer', 'ppf-599'); } catch (e) { /* storage blocked: back link falls back to / */ }
     window.location.assign(thankYou);
   });
 })();

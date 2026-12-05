@@ -1,5 +1,6 @@
 // Package only public static page files; no framework or dependencies are needed.
-// research.md, tracking.md, hosting.md and ghl-form.css are never published.
+// research.md, tracking.md and ghl-form.css are never published.
+// Run by the parent build.mjs, which places this dist/ at /ppf/ on hpdetails.getkoup.com.
 import { readFile, mkdir, rm, copyFile, access } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';

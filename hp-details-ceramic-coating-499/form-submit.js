@@ -13,8 +13,6 @@
     if (action !== 'set-sticky-contacts' || storageKey !== `embedded_iframe_${frame.id}` || frameId !== frame.id ||
         typeof locationId !== 'string' || !locationId || typeof fingerprint !== 'string' || !fingerprint.trim()) return;
     redirected = true;
-    // This is the main offer: clear any sub-offer key so the thank-you back link points here.
-    try { sessionStorage.removeItem('hp-thank-you-offer'); } catch {}
     // Let GHL's own success message show for a moment, then open the thank-you page.
     setTimeout(() => window.location.assign(new URL('thank-you.html', window.location.href).href), 1200);
   });
