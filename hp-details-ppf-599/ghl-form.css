@@ -1,13 +1,15 @@
-/* HP MOBILE DETAILING — COMPLETE REPLACEMENT FORM CSS.
+/* HP MOBILE DETAILING — $599 HIGHWAY PROTECTION PACKAGE (PPF) — COMPLETE REPLACEMENT FORM CSS.
    Select ALL existing form Custom CSS and replace it with this entire file.
    Paste CSS only, without <style> tags, then Save and Publish.
-   Designed for the landing page's frosted-glass enquiry cards (black + HP red #be1c1e).
-   Fields (as published): Full Name → Phone → Car Details.
-   Set native submit label to: Get my PPF quote ↗ (the $599 PPF page; the $499 page uses its own copy)
-   The outer form is transparent so the page's glass card shows through.
+   Designed for the page's dark frosted-glass form card (black + HP red #be1c1e):
+   transparent wrappers, translucent glass fields with light text, uppercase Montserrat
+   labels, a red focus ring and a red pill button matching the page's buttons.
+   Fields: Full Name → Phone → Car Details. Native submit label: Get my PPF quote →
    Fields, validation, consent, CAPTCHA and native submission stay intact. */
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Source+Sans+3:wght@400;600&display=swap");
 :root {
-  --hp-font: Arial, Helvetica, sans-serif;
+  --hp-display: "Montserrat", "Arial Black", Arial, sans-serif;
+  --hp-body: "Source Sans 3", "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
   --hp-text: #f7f5f5;
   --hp-muted: #b9b0b0;
   --hp-field: rgba(255, 255, 255, .07);
@@ -24,7 +26,7 @@ html, body {
 .hl-app, .hl_form-builder--main, .ghl-form-wrap, #_builder-form {
   background: transparent !important;
   color: var(--hp-text);
-  font-family: var(--hp-font) !important;
+  font-family: var(--hp-body) !important;
 }
 .hl_form-builder--main { padding: 0 !important; }
 .ghl-form-wrap, #_builder-form {
@@ -56,9 +58,11 @@ html, body {
 }
 #_builder-form label, #_builder-form .field-label {
   color: var(--hp-text) !important;
-  font-family: var(--hp-font) !important;
-  font-size: 12px !important;
-  font-weight: 600 !important;
+  font-family: var(--hp-display) !important;
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+  letter-spacing: .08em !important;
+  text-transform: uppercase !important;
   line-height: 1.6 !important;
 }
 #_builder-form .field-label {
@@ -83,7 +87,7 @@ html body #_builder-form .form-builder--item select {
   border: 1px solid var(--hp-border) !important;
   border-radius: 12px !important;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, .04) !important;
-  font: 400 16px/1.5 var(--hp-font) !important;
+  font: 400 16px/1.5 var(--hp-body) !important;
   caret-color: var(--hp-red-light);
   transition: border-color .2s, background-color .2s, box-shadow .2s;
 }
@@ -133,12 +137,12 @@ html body #_builder-form .form-builder--item .iti--show-selected-dial-code input
   color: var(--hp-text) !important;
   border: 1px solid var(--hp-border) !important;
   border-radius: 10px !important;
-  font: 400 16px/1.5 var(--hp-font) !important;
+  font: 400 16px/1.5 var(--hp-body) !important;
 }
 #_builder-form input[type="checkbox"], #_builder-form input[type="radio"] {
   accent-color: var(--hp-red);
 }
-/* Glossy red submit button, matching the page buttons. */
+/* Red pill submit button, matching the page buttons. */
 #_builder-form .form-builder--btn-submit { margin-top: 6px !important; }
 #_builder-form button[type="submit"] {
   box-sizing: border-box !important;
@@ -146,12 +150,14 @@ html body #_builder-form .form-builder--item .iti--show-selected-dial-code input
   min-height: 52px !important;
   height: auto !important;
   padding: 15px 18px !important;
-  background: linear-gradient(180deg, #d62a2c, #a8171a) !important;
+  background: linear-gradient(180deg, #d92b2e, #be1c1e) !important;
   color: #fff !important;
-  border: 1px solid rgba(224, 57, 59, .35) !important;
-  border-radius: 12px !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .25), 0 10px 26px -8px rgba(190, 28, 30, .55) !important;
-  font: 700 13px/1.5 var(--hp-font) !important;
+  border: 1px solid rgba(255, 90, 92, .35) !important;
+  border-radius: 999px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .25), 0 10px 26px -8px rgba(190, 28, 30, .6) !important;
+  font: 800 15px/1.3 var(--hp-display) !important;
+  letter-spacing: .06em !important;
+  text-transform: uppercase !important;
   text-align: center !important;
   white-space: normal !important;
   cursor: pointer;
@@ -164,7 +170,8 @@ html body #_builder-form .form-builder--item .iti--show-selected-dial-code input
 }
 #_builder-form button[type="submit"] .button-text p { margin: 0 !important; }
 #_builder-form button[type="submit"]:hover {
-  background: linear-gradient(180deg, #e33436, #b81b1e) !important;
+  background: linear-gradient(180deg, #e33436, #c41f22) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .25), 0 14px 30px -8px rgba(190, 28, 30, .7) !important;
   transform: translateY(-1px);
 }
 #_builder-form button[type="submit"]:focus-visible {
@@ -186,7 +193,7 @@ html body #_builder-form .form-builder--item .iti--show-selected-dial-code input
 #_builder-form .form-builder--description,
 #_builder-form .form-builder--description p {
   color: var(--hp-muted) !important;
-  font-family: var(--hp-font) !important;
+  font-family: var(--hp-body) !important;
   font-size: 11px !important;
   line-height: 1.7 !important;
 }
