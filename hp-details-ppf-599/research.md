@@ -50,10 +50,10 @@ From hpdetails.com portfolio (cdn.prod.website-files.com/68ca414cacdb7f74fd47dd0
 Review photos in assets/reviews/ are each reviewer's own photo (from the $499 folder's verified set). No Shine Squad photos are used.
 
 ## CTA
-GHL form in the hero card. **Preview stand-in:** HP's existing form `oGnO4LrgOwh6ZgCoFWTM` ("Ceramic Coating  - 499"), whose button reads "Get my $499 quote". It must be replaced with a $599 PPF form before going live. Confirmed submissions go to HP's shared thank-you page `https://hpdetails.getkoup.com/thank-you.html` (one thank-you per brand) with sessionStorage `hp-thank-you-offer=ppf-599`.
+GHL form `RmlVi43fyt8mv5nvnPfT` (“Highway Protection Package  - 599 ”, supplied 2026-12-05, location `6yzCSlwfH5VvcGI5PGF1`) in the hero card, styled by `ghl-form.css` (applied in GHL by the user; button “Get my $599 quote ↗”). Confirmed submissions go to HP's shared thank-you page `https://hpdetails.getkoup.com/thank-you.html` (one thank-you per brand) with sessionStorage `hp-thank-you-offer=ppf-599`.
 
 ## Open items
-1. New GHL form for the $599 PPF offer (fields Full Name → Phone → Car Details; paste `ghl-form.css`; button "Get my PPF quote ↗").
+1. ~~GHL form~~ — `RmlVi43fyt8mv5nvnPfT`, embedded 2026-12-05.
 2. Shared thank-you: HP's main `thank-you.html` still says "$499 10-year ceramic coating" and isn't in the SosaaTintz layout. Per the shared thank-you rule, remove the price and add the `hp-thank-you-offer` back link before this page goes live.
 3. Hosting: planned as `hpdetails.getkoup.com/ppf-599/` (decide: proxy from the $499 Netlify site, or merge into one HP folder/site).
 4. Film brand / warranty, if HP wants them shown.

@@ -7,8 +7,7 @@
 // the sessionStorage key only lets that page point "Back to the offer" here.
 (() => {
   'use strict';
-  // PREVIEW STAND-IN: HP's existing "Ceramic Coating  - 499" form. Swap in the $599 PPF form ID before going live.
-  const formId = 'oGnO4LrgOwh6ZgCoFWTM';
+  const formId = 'RmlVi43fyt8mv5nvnPfT'; // GHL form "Highway Protection Package  - 599 " 
   const thankYou = 'https://hpdetails.getkoup.com/thank-you.html';
   let redirected = false;
 

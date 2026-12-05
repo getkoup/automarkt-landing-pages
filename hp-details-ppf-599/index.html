@@ -115,10 +115,10 @@ h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:1.08;le
 .form-card p.lead-in{font-size:.92rem;color:var(--muted);margin-bottom:16px}
 #quote{scroll-margin-top:96px}
 .form-card:has(.form-slot){padding-bottom:14px}
-.form-slot{position:relative;min-height:376px}
+.form-slot{position:relative;min-height:356px}
 .form-slot.is-ready{min-height:0}
-.ghl-form-frame{position:relative;z-index:1;display:block;width:100%;height:376px;min-height:376px;overflow:hidden;border:0;border-radius:4px;background:transparent;color-scheme:normal}
-@media(max-width:560px){.form-slot,.ghl-form-frame{min-height:392px}}
+.ghl-form-frame{position:relative;z-index:1;display:block;width:100%;height:356px;min-height:356px;overflow:hidden;border:0;border-radius:4px;background:transparent;color-scheme:normal}
+@media(max-width:560px){.form-slot,.ghl-form-frame{min-height:364px}}
 .form-loading{position:absolute;inset:0;display:flex;flex-direction:column;gap:14px;transition:opacity .3s}
 .form-slot.is-ready .form-loading{opacity:0;visibility:hidden}
 .form-fallback{position:absolute;left:0;right:0;bottom:0;font-size:.85rem;color:var(--muted);text-align:center;opacity:0;transition:opacity .3s}
@@ -475,8 +475,8 @@ h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:1.08;le
     <div class="form-card" id="quote">
       <h2>Get Your Free PPF Quote</h2>
       <p class="lead-in">Tell us about your vehicle and the HP team will contact you within one business day.</p>
-      <!-- PREVIEW STAND-IN: HP's existing GHL form "Ceramic Coating  - 499" (oGnO4LrgOwh6ZgCoFWTM).
-           Replace with the $599 PPF form before this page goes live (ID in the src, id, data-* attributes and ghl-thanks.js).
+      <!-- GHL form "Highway Protection Package  - 599" (RmlVi43fyt8mv5nvnPfT), supplied 2026-12-05, embedded inline.
+           The supplied data-layout is dropped so the iframe stays mounted in this card and loads once.
            Pre-wrapped so form_embed.js does not move (and reload) the iframe; ghl-thanks.js sends leads to HP's shared thank-you page. -->
       <div class="form-slot" id="form-slot">
         <div class="form-loading" aria-hidden="true">
@@ -486,18 +486,19 @@ h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:1.08;le
           <i class="sk sk-b"></i>
         </div>
         <p class="form-fallback" role="status">Form taking a while? Call or text <a href="tel:+16824654893">(682) 465-4893</a></p>
-        <div id="inline-oGnO4LrgOwh6ZgCoFWTM-div"><div id="inline-oGnO4LrgOwh6ZgCoFWTM-wrapper" class="ep-wrapper">
+        <div id="inline-RmlVi43fyt8mv5nvnPfT-div"><div id="inline-RmlVi43fyt8mv5nvnPfT-wrapper" class="ep-wrapper">
         <iframe class="ghl-form-frame"
-          src="https://api.leadconnectorhq.com/widget/form/oGnO4LrgOwh6ZgCoFWTM"
-          style="display:block;width:100%;height:376px;border:none;border-radius:4px;visibility:hidden;opacity:0"
-          id="inline-oGnO4LrgOwh6ZgCoFWTM" height="376" scrolling="no" loading="eager" fetchpriority="high"
+          src="https://api.leadconnectorhq.com/widget/form/RmlVi43fyt8mv5nvnPfT"
+          style="display:block;width:100%;height:356px;border:none;border-radius:4px;visibility:hidden;opacity:0"
+          id="inline-RmlVi43fyt8mv5nvnPfT" height="356" scrolling="no" loading="eager" fetchpriority="high"
           allowtransparency="true"
           data-trigger-type="alwaysShow" data-trigger-value=""
           data-activation-type="alwaysActivated" data-activation-value=""
           data-deactivation-type="neverDeactivate" data-deactivation-value=""
-          data-form-name="Ceramic Coating  - 499" data-height="376"
-          data-layout-iframe-id="inline-oGnO4LrgOwh6ZgCoFWTM"
-          data-form-id="oGnO4LrgOwh6ZgCoFWTM"
+          data-form-name="Highway Protection Package  - 599 " data-height="356"
+          data-layout-iframe-id="inline-RmlVi43fyt8mv5nvnPfT"
+          data-form-id="RmlVi43fyt8mv5nvnPfT"
+          data-cookie-consent="true" data-cookie-consent-provider="auto"
           title="Highway Protection Package $599 PPF quote form"></iframe>
         </div></div>
       </div>
@@ -801,6 +802,6 @@ h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:1.08;le
   <a class="pkg-cta" href="#quote">Get My Quote<em>$599 <span aria-hidden="true">→</span></em></a>
 </aside>
 
-<script src="site.js?v=20261205a" defer></script>
+<script src="site.js?v=20261205b" defer></script>
 </body>
 </html>
