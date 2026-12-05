@@ -2,6 +2,12 @@
 
 Requested hostname: https://hpdetails.getkoup.com/
 
+One Netlify site serves every HP page:
+
+- `/` is the $499 ceramic coating page (this folder).
+- `/thank-you.html` is the shared thank-you page for all HP pages (no price, no back link).
+- `/ppf/` is the $599 Highway Protection Package (PPF) page, from the `ppf/` subfolder. `build.mjs` runs `ppf/build.mjs` and copies its output to `dist/ppf/`. The URL has no price so it stays the same if the offer changes.
+
 ## Netlify project
 
 - Project: `hp-details-ceramic-coating-499`.
