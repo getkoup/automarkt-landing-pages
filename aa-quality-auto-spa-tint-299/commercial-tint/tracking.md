@@ -2,7 +2,10 @@
 
 None added yet. Waiting for the user to confirm tracking.
 
-The other A&A pages on aaquality.getkoup.com use GTM `GTM-NFRKT6JQ` and Google Ads `AW-18361539514` (see `../tracking.md`). They are not copied here until the user approves.
+## Google Ads + Google Tag Manager (added 2026-12-08)
+- User-supplied in chat on 2026-12-08 for the A&A pages: Google Ads `AW-18361539514` and GTM `GTM-NFRKT6JQ` (the same IDs as `../tracking.md`).
+- The gtag loader + config and the standard GTM loader are in `<head>`, and the GTM noscript iframe sits right after `<body>`, the same snippets the main A&A page uses. The user's pasted GTM part loaded `gtm.js` as a plain script without the `gtm.start` event, so the standard GTM snippet is used instead (same container ID).
+- No conversion label or custom event was added. Leads are counted on the shared thank-you page, which carries the same tags.
 
 | What | ID / URL | Where |
 |---|---|---|

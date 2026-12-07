@@ -27,4 +27,4 @@ Copied from `black-sheep-auto-detailing` section by section: offer ribbon, heade
 
 ## Pending
 - GHL form `z3i3v4EuDYpon0FvkCMl` embedded in both cards (see tracking.md). In GHL: change the submit text to "Claim up to 30% off ↗", set the default phone country to US, and replace "ourcompany" in the consent text with A&A Quality Auto Spa. Form CSS reference: `ghl-form.css` / `ghl-form.md`.
-- Tracking: none added yet (see tracking.md).
+- Tracking: Google Ads `AW-18361539514` + GTM `GTM-NFRKT6JQ` added 2026-12-08 (see tracking.md).
