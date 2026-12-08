@@ -37,6 +37,6 @@ All are the client's own job photos; none are stock or AI.
 - `glass-blur.webp`: tiny blurred copy of the hero, used under the lower glass form card.
 
 ## Pending
-- **GHL form:** `6SIsdahwboqgE0FiAU9j` ("Detailing (Google) - $20 off") embedded in both cards on 2026-12-08 with the custom CSS from `ghl-form.css` already applied in GHL. `thank-you.html` + `ghl-thanks.js` added the same day (redirect verified on the live domain 2026-12-08 with a mocked GHL success message; no real test lead submitted yet). Still to do: set the form's default phone country to US in GHL (the preview showed a geo-detected flag).
+- **GHL form:** `kHmRyuBxw18EnrKEJ2Np` (replaced `6SIsdahwboqgE0FiAU9j` on 2026-12-09) ("Detailing (Google) - $20 off") embedded in both cards on 2026-12-08 with the custom CSS from `ghl-form.css` already applied in GHL. `thank-you.html` + `ghl-thanks.js` added the same day (redirect verified on the live domain 2026-12-08 with a mocked GHL success message; no real test lead submitted yet). Still to do: set the form's default phone country to US in GHL (the preview showed a geo-detected flag).
 - **Tracking:** none supplied yet (see `tracking.md`).
 - **Hosting / domain:** Netlify project + `tmcleansedrive.getkoup.com`; the Hostinger CNAME is the user's to add (see `hosting.md`).
