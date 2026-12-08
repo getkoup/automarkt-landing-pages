@@ -15,12 +15,13 @@ User requested all existing 719 pages plus the four offers on Netlify, keeping t
 ## Public routes
 
 - Preserved homepage `/`, `/tint/`, `/ppf/`, `/cc/`, `/auto-tint/`, and `/thank-you.html`.
-- Added `/tint-299/`, `/full-front-ppf-1799/`, `/partial-front-ppf-999/`, `/bumper-ppf-499/`, each with its own `thank-you.html`.
+- `/tint-299/`, `/full-front-ppf-1799/`, `/partial-front-ppf-999/`, and `/bumper-ppf-499/` each have their own `thank-you.html`.
+- `/ppf-highway-protection/` is the separate $499 Highway Protection offer, packaged from `719-ppf-highway-protection-499`. Its GHL form already redirects to the shop’s own thank-you page; no new shared-site redirect. The $599 `/ppf/` service is unchanged.
 - Preserve the old service confirmation redirects (`/tint/thank-you.html`, `/ppf/thank-you.html`, `/cc/thank-you.html` → `/thank-you.html`).
 - Preserve the current `/ceramic` exclusion with a 404 response. It is not the live `/cc/` page.
 - The new offers include the merged single-load form fix from PR #41. Existing legacy page content and tracking stay as supplied; no ad tracking is added to any new offer or its confirmation.
 
-`build-netlify.mjs` copies public static files into ignored `netlify-dist/`. It includes copies of the four isolated offer folders at the agreed route prefixes; the deployed pages do not depend on Vercel or on sibling source folders. Source files remain isolated and authoritative. Research, tracking notes, hosting configuration and the unused ceramic import are excluded from the public bundle.
+`build-netlify.mjs` copies public static files into ignored `netlify-dist/`. It includes copies of the isolated offer folders at the agreed route prefixes; the deployed pages do not depend on Vercel or on sibling source folders. Source files remain isolated and authoritative. Research, tracking notes, hosting configuration and the unused ceramic import are excluded from the public bundle.
 
 The packaging step inserts an in-place trailing-slash normalization before routed landing-page assets load. This keeps bare URLs, relative images/scripts and local thank-you redirects working without a second navigation. Do not add Netlify `/route` → `/route/` redirect rules: normalized rule matching can loop. Pretty URLs is disabled to preserve explicit `thank-you.html` URLs.
 
