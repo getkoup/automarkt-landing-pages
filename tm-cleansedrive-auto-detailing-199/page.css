@@ -321,9 +321,7 @@ address { font-style: normal; }
   .brand img { width: 42px; height: 42px; }
   .brand span { font-size: 15px; }
   .brand small { font-size: 9px; letter-spacing: .1em; }
-  .header-call { padding: 9px 13px; font-size: 13px; }
-  .header-call .num { display: none; }
-  .header-call .short { display: inline; }
+  .header-call { padding: 9px 12px; font-size: 13px; gap: 7px; flex-shrink: 0; }
   .card-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .feature { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 4px 16px; padding: 20px 18px; }
   .feature .icon { grid-row: span 2; margin: 0; }
@@ -461,4 +459,15 @@ address { font-style: normal; }
   .thank-you-main { padding-block: 40px; }
   .thank-you-grid, .thank-you-next { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .thank-you-next { margin-top: 32px; padding: 24px; }
+}
+
+/* Header call button keeps the number on phones */
+@media (max-width: 600px) {
+  .brand { gap: 9px; }
+  .brand small { display: none; }
+}
+@media (max-width: 360px) {
+  .brand img { width: 36px; height: 36px; }
+  .brand span { font-size: 13px; }
+  .header-call { padding: 8px 9px; font-size: 12px; gap: 6px; }
 }
