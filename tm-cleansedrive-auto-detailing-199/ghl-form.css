@@ -1,0 +1,235 @@
+/* TM CLEANSEDRIVE: MOBILE DETAILING ($20 off first detail, packages from $199): COMPLETE REPLACEMENT FORM CSS.
+   Form: (pending) TM Cleansedrive detailing form. Fields: Full Name -> Phone -> Vehicle year, make and model.
+   Set the native submit button text to: Claim $20 off ↗
+   Select ALL existing form Custom CSS and replace it with this entire file.
+   Paste CSS only, without <style> tags, then Save and Publish.
+   Built for the landing page's frosted-glass form cards (black #05090b + teal #1fb8d3):
+   the form itself stays transparent so the page's glass card shows through,
+   fields are clear glass with white text, and the button is the polished teal
+   rounded rectangle (12px corners, never a pill) with a slow light sweep.
+   Fields, validation, consent, CAPTCHA and native submission stay intact. */
+:root {
+  --tm-font: "IBM Plex Sans", Arial, Helvetica, sans-serif;
+  --tm-text: #ffffff;
+  --tm-label: #e8ecf5;
+  --tm-muted: #c3cadb;
+  --tm-placeholder: rgba(255, 255, 255, .55);
+  --tm-field: rgba(255, 255, 255, .08);
+  --tm-field-focus: rgba(255, 255, 255, .12);
+  --tm-field-solid: #12262b;
+  --tm-border: rgba(255, 255, 255, .22);
+  --tm-border-hover: rgba(255, 255, 255, .35);
+  --tm-radius: 14px;
+  --tm-btn-radius: 12px;
+  --tm-teal: #1fb8d3;
+  --tm-teal-hi: #7fe3f2;
+  --tm-teal-lo: #0498b3;
+}
+
+/* 1. Transparent shell: no white box, no inner border, no padding. */
+html, body {
+  margin: 0 !important;
+  background: transparent !important;
+}
+.hl-app, .hl_form-builder--main, .ghl-form-wrap, #_builder-form {
+  background: transparent !important;
+  color: var(--tm-text);
+  font-family: var(--tm-font) !important;
+}
+.hl_form-builder--main { padding: 0 !important; }
+.ghl-form-wrap, #_builder-form {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+#_builder-form .fields-container {
+  margin: 0 !important;
+  padding: 0 !important;
+  gap: 0 !important;
+}
+#_builder-form .form-field-wrapper {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  flex-basis: 100% !important;
+  margin: 0 0 12px !important;
+  padding: 0 !important;
+}
+#_builder-form .form-builder--item {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* 2. Labels. */
+#_builder-form label, #_builder-form .field-label {
+  color: var(--tm-label) !important;
+  font-family: var(--tm-font) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  line-height: 1.5 !important;
+}
+#_builder-form .field-label {
+  display: block !important;
+  margin-bottom: 6px !important;
+}
+#_builder-form .field-label * {
+  color: inherit !important;
+  font: inherit !important;
+}
+
+/* 3. Clear-glass fields. Strong enough to override GHL's generated input rules. */
+html body #_builder-form .form-builder--item input[type]:is([type="text"], [type="email"], [type="tel"], [type="number"], [type="url"], [type="date"], [type="search"]),
+html body #_builder-form .form-builder--item textarea,
+html body #_builder-form .form-builder--item select {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 50px !important;
+  padding: 12px 14px !important;
+  background: var(--tm-field) !important;
+  color: var(--tm-text) !important;
+  border: 1px solid var(--tm-border) !important;
+  border-radius: var(--tm-radius) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12) !important;
+  font: 500 16px/1.5 var(--tm-font) !important;
+  caret-color: var(--tm-teal-hi);
+  transition: border-color .2s, background-color .2s, box-shadow .2s;
+}
+#_builder-form textarea { min-height: 110px !important; resize: vertical; }
+#_builder-form select option { background: var(--tm-field-solid); color: var(--tm-text); }
+#_builder-form input::placeholder, #_builder-form textarea::placeholder {
+  color: var(--tm-placeholder) !important;
+  font: inherit !important;
+  opacity: 1 !important;
+}
+html body #_builder-form .form-builder--item input:hover,
+html body #_builder-form .form-builder--item textarea:hover,
+html body #_builder-form .form-builder--item select:hover {
+  border-color: var(--tm-border-hover) !important;
+}
+html body #_builder-form .form-builder--item input:focus,
+html body #_builder-form .form-builder--item textarea:focus,
+html body #_builder-form .form-builder--item select:focus {
+  background: var(--tm-field-focus) !important;
+  border-color: var(--tm-teal-hi) !important;
+  box-shadow: 0 0 0 3px rgba(31, 184, 211, .22), inset 0 1px 0 rgba(255, 255, 255, .12) !important;
+  outline: none !important;
+}
+/* Browser autofill would paint fields yellow/white: keep them dark glass. */
+html body #_builder-form .form-builder--item input[type]:-webkit-autofill {
+  -webkit-text-fill-color: var(--tm-text) !important;
+  -webkit-box-shadow: 0 0 0 1000px var(--tm-field-solid) inset !important;
+  caret-color: var(--tm-teal-hi);
+}
+
+/* 4. Phone field: keep GHL's flag and country-code picker working. */
+#_builder-form .iti { width: 100% !important; }
+html body #_builder-form .form-builder--item .iti--allow-dropdown:not(.iti--separate-dial-code):not(.iti--show-selected-dial-code) input[type="tel"] {
+  padding-left: 54px !important;
+}
+html body #_builder-form .form-builder--item .iti--separate-dial-code input[type="tel"],
+html body #_builder-form .form-builder--item .iti--show-selected-dial-code input[type="tel"] {
+  padding-left: 104px !important;
+}
+#_builder-form .iti__selected-dial-code { color: var(--tm-text) !important; }
+#_builder-form .iti__dial-code { color: var(--tm-muted) !important; }
+#_builder-form .iti__arrow { border-top-color: var(--tm-teal-hi) !important; }
+#_builder-form .iti__arrow--up { border-bottom-color: var(--tm-teal-hi) !important; border-top-color: transparent !important; }
+.iti__country-list, .iti__dropdown-content {
+  background: var(--tm-field-solid) !important;
+  color: var(--tm-text) !important;
+  border: 1px solid var(--tm-border) !important;
+  border-radius: 12px !important;
+}
+.iti__country.iti__highlight, .iti__country:hover { background: #173a42 !important; }
+.iti__dropdown-content .iti__search-input {
+  box-sizing: border-box !important;
+  background: var(--tm-field-solid) !important;
+  color: var(--tm-text) !important;
+  border: 1px solid var(--tm-border) !important;
+  border-radius: 10px !important;
+  font: 500 16px/1.5 var(--tm-font) !important;
+}
+
+/* 5. Checkboxes, consent and help text: readable on glass, never hidden. */
+#_builder-form input[type="checkbox"], #_builder-form input[type="radio"] {
+  accent-color: var(--tm-teal);
+  width: 18px !important;
+  height: 18px !important;
+}
+#_builder-form .terms-and-conditions, #_builder-form .terms-and-conditions *,
+#_builder-form .sms-consent, #_builder-form .sms-consent *,
+#_builder-form .form-builder--description, #_builder-form .form-builder--description * {
+  color: var(--tm-muted) !important;
+  font-family: var(--tm-font) !important;
+  font-size: 11px !important;
+  line-height: 1.65 !important;
+}
+
+/* 6. Polished teal submit button: rounded rectangle (NOT a pill) + light sweep. */
+#_builder-form .form-builder--btn-submit { margin-top: 4px !important; }
+#_builder-form button[type="submit"] {
+  position: relative !important;
+  overflow: hidden !important;
+  isolation: isolate;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-height: 56px !important;
+  height: auto !important;
+  padding: 15px 18px !important;
+  background: linear-gradient(180deg, #c9f4fb 0%, #4fd0e4 46%, #0498b3 54%, #2bbfd8 100%) !important;
+  color: #03171b !important;
+  border: 0 !important;
+  border-radius: var(--tm-btn-radius) !important;
+  box-shadow: 0 14px 32px rgba(31, 184, 211, .22), inset 0 1px 0 rgba(255, 255, 255, .65), inset 0 -2px 0 rgba(4, 65, 77, .25) !important;
+  font: 700 15px/1.4 var(--tm-font) !important;
+  letter-spacing: .01em;
+  text-align: center !important;
+  white-space: normal !important;
+  cursor: pointer;
+  transition: transform .2s, box-shadow .2s, filter .2s;
+}
+#_builder-form button[type="submit"]::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: -60%;
+  width: 38%;
+  height: 100%;
+  background: linear-gradient(100deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .55), rgba(255, 255, 255, 0));
+  transform: skewX(-20deg);
+  animation: tm-sheen 4s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes tm-sheen { 0%, 62% { left: -60%; } 100% { left: 130%; } }
+@media (prefers-reduced-motion: reduce) { #_builder-form button[type="submit"]::after { display: none; animation: none; } }
+#_builder-form button[type="submit"] .button-text,
+#_builder-form button[type="submit"] .button-text * {
+  color: inherit !important;
+  font: inherit !important;
+}
+#_builder-form button[type="submit"] .button-text p { margin: 0 !important; }
+#_builder-form button[type="submit"]:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.04);
+  box-shadow: 0 18px 40px rgba(31, 184, 211, .32), inset 0 1px 0 rgba(255, 255, 255, .7), inset 0 -2px 0 rgba(4, 65, 77, .25) !important;
+}
+#_builder-form button[type="submit"]:focus-visible {
+  outline: 3px solid rgba(127, 227, 242, .6) !important;
+  outline-offset: 3px !important;
+}
+#_builder-form button[type="submit"]:disabled { opacity: .65 !important; cursor: wait; transform: none; }
+
+/* 7. Errors and links. */
+#_builder-form .error, #_builder-form .error-message,
+#_builder-form .hl-error, #_builder-form [role="alert"] {
+  color: #ffb4b4 !important;
+  font-size: 12px !important;
+}
+#_builder-form a { color: var(--tm-teal-hi) !important; text-underline-offset: 3px; }
