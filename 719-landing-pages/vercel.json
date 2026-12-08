@@ -56,6 +56,10 @@
     {
       "src": "/bumper-ppf-499/(.*)",
       "dest": "https://719-bumper-ppf-499.vercel.app/$1"
+    },
+    {
+      "src": "/ppf-highway-protection/(.*)",
+      "dest": "https://719-auto-customs.netlify.app/ppf-highway-protection/$1"
     }
   ]
 }
