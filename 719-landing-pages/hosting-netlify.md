@@ -16,7 +16,7 @@ User requested all existing 719 pages plus the four offers on Netlify, keeping t
 
 - Preserved homepage `/`, `/tint/`, `/ppf/`, `/cc/`, `/auto-tint/`, and `/thank-you.html`.
 - `/tint-299/`, `/full-front-ppf-1799/`, `/partial-front-ppf-999/`, and `/bumper-ppf-499/` each have their own `thank-you.html`.
-- `/ppf-highway-protection/` is the separate $499 Highway Protection offer, packaged from `719-ppf-highway-protection-499`. Its GHL form already redirects to the shop’s own thank-you page; no new shared-site redirect. The $599 `/ppf/` service is unchanged.
+- `/ppf-highway-protection/` is the separate $499 Highway Protection offer, packaged from `719-ppf-highway-protection-499`. The existing Vercel site proxies just this path and its assets to the same path on `719-auto-customs.netlify.app`, so visitors stay on `719.getkoup.com` without a DNS cutover. The GHL form redirects to the shop’s own thank-you page. The $599 `/ppf/` service is unchanged.
 - Preserve the old service confirmation redirects (`/tint/thank-you.html`, `/ppf/thank-you.html`, `/cc/thank-you.html` → `/thank-you.html`).
 - Preserve the current `/ceramic` exclusion with a 404 response. It is not the live `/cc/` page.
 - The new offers include the merged single-load form fix from PR #41. Existing legacy page content and tracking stay as supplied; no ad tracking is added to any new offer or its confirmation.
