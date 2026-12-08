@@ -4,7 +4,7 @@ Built 2026-12-08 on branch `tm-cleansedrive-auto-detailing-199`. Hosted on Netli
 
 ## Brief
 - **Client:** TM Cleansedrive (TMCleansedrive LLC), mobile car detailing, Melbourne, FL. Owner-operated by Pier. No shop address: fully mobile.
-- **Contact:** (352) 696-4860 (call or text) · tmcleansedrive03@gmail.com · Mon–Sat 9 AM – 6 PM.
+- **Contact:** (321) 389-0972 on the landing page (supplied by the user 2026-12-09; the client's own site lists (352) 696-4860, call or text) · tmcleansedrive03@gmail.com · Mon–Sat 9 AM – 6 PM.
 - **Website:** https://www.tmcleansedrive.com/ (Odoo site) · Instagram https://www.instagram.com/tmcleansedrive/
 - **Offer (user, in chat 2026-12-08):** "First Detail $20 Off" and "Packages Starting at $199".
 - **Service area:** all of Brevard County: Melbourne, West Melbourne, Palm Bay, Viera, Rockledge, Cocoa, Merritt Island, Satellite Beach, Indialantic, Melbourne Beach, Indian Harbour Beach (11 cities).
