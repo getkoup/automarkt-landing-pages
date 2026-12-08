@@ -10,7 +10,8 @@ const offers = {
   'tint-299': '719-ceramic-tint-299',
   'full-front-ppf-1799': '719-full-front-ppf-1799',
   'partial-front-ppf-999': '719-partial-front-ppf-999',
-  'bumper-ppf-499': '719-bumper-ppf-499'
+  'bumper-ppf-499': '719-bumper-ppf-499',
+  'ppf-highway-protection': '719-ppf-highway-protection-499'
 };
 
 // Recreate only this generated directory inside the current client collection.
