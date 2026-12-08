@@ -16,7 +16,7 @@
 
 Add only this record. Don't change the nameservers or any other record. After the record resolves, Netlify issues the HTTPS certificate for `tmcleansedrive.getkoup.com`. The Netlify URL works without the DNS record.
 
-**Status (2026-12-08):** record handed to the user; not yet added.
+**Status (2026-12-08):** CNAME added by the user in Hostinger and resolving publicly. Let's Encrypt certificate issued (expires 2027-03-08), HTTPS returns 200 and HTTP redirects to HTTPS.
 
 ## Production deploy
 
