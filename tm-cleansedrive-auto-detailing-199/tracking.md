@@ -1,6 +1,17 @@
 # Tracking
 
-No pixels or ad tags have been supplied for this page yet. The GHL lead form is embedded (below).
+## Ads / analytics (supplied by the user 2026-12-09)
+
+| Tag | ID | Placement | Pages |
+|---|---|---|---|
+| Google tag (Google Ads) | `AW-16828382025` | first thing in `<head>` | `index.html`, `thank-you.html` |
+| Google Tag Manager | `GTM-KZ3TNSRX` | standard loader in `<head>` right after the Google tag; noscript iframe right after `<body>` | `index.html`, `thank-you.html` |
+
+- `AW-16828382025` is pasted as given: `gtm.js?id=AW-16828382025` loader + `gtag('js', new Date())`, no `gtag('config')` line.
+- `GTM-KZ3TNSRX` was pasted as a gtag-style snippet (`gtm.js?id=GTM-KZ3TNSRX` + `gtag('js')`), which skips the `gtm.start` event. The standard GTM loader + noscript for the same container is used instead, as on the other agency pages.
+- Both tags are on the thank-you page too, so a conversion can fire on the `thank-you.html` page view. No conversion event, GA or Meta pixel is hard-coded; conversions are expected to be configured in GTM / Google Ads.
+
+## Lead form
 
 Notes:
 - The client's own website (tmcleansedrive.com) carries a Meta pixel and a GHL booking widget. They were **not** copied here; add tracking only when the user supplies it for this page.
