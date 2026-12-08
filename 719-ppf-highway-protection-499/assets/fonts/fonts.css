@@ -1,0 +1,25 @@
+/* Latin WOFF2 subsets of the typefaces used on the original 719 PPF page. */
+@font-face {
+  font-family: 'Barlow Condensed'; font-style: normal; font-weight: 600; font-display: swap;
+  src: url('barlow-condensed-600.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Barlow Condensed'; font-style: normal; font-weight: 700; font-display: swap;
+  src: url('barlow-condensed-700.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Barlow Condensed'; font-style: normal; font-weight: 800; font-display: swap;
+  src: url('barlow-condensed-800.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Kaushan Script'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url('kaushan-script.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Source Sans 3'; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url('source-sans-3.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Source Sans 3'; font-style: italic; font-weight: 400; font-display: swap;
+  src: url('source-sans-3-italic.woff2') format('woff2');
+}
