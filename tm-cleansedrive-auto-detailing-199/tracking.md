@@ -18,7 +18,8 @@ Notes:
 
 | What | ID / URL | Where |
 |---|---|---|
-| GHL form | `6SIsdahwboqgE0FiAU9j` ("Detailing (Google) - $20 off"); no location ID in the supplied embed | index.html hero (`inline-6SIsdahwboqgE0FiAU9j`, eager) + lower card (`inline-6SIsdahwboqgE0FiAU9j-lower`, lazy), pre-wrapped against the form_embed reload; one `form_embed.js` script |
+| GHL form | `kHmRyuBxw18EnrKEJ2Np` ("Detailing (Google) - $20 off"); no location ID in the supplied embed | index.html hero (`inline-kHmRyuBxw18EnrKEJ2Np`, eager) + lower card (`inline-kHmRyuBxw18EnrKEJ2Np-lower`, lazy), pre-wrapped against the form_embed reload; one `form_embed.js` script |
 
 - Form embedded 2026-12-08 from the user's pasted embed code. Headless check at 1440px and 390px: both frames load with the custom CSS applied (fields Full Name → Phone → Car Details, button "Claim $20 off ↗"). No test lead was submitted.
 - Thank-you page added 2026-12-08: `thank-you.html` (noindex, no tracking tags yet). `ghl-thanks.js` redirects to it after GHL's verified success message from either form frame. The supplied embed has no location ID, so the script does not compare one. Verified on the live domain 2026-12-08 with a mocked GHL success message (redirects to `thank-you.html`); not yet tested with a real submission.
+- 2026-12-09: form replaced at the user's request. Old form `6SIsdahwboqgE0FiAU9j` → new form `kHmRyuBxw18EnrKEJ2Np` (same name and fields: Full Name, Phone, Car Details). The custom CSS is already applied on the new form; its button reads "Request Free Quote". `data-cookie-consent` attributes from the pasted embed were left out, as on the other agency pages.
