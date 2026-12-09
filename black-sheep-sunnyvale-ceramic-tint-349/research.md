@@ -6,7 +6,7 @@ Created 2026-11-27 at the user's request: a copy of the Fremont tint page (`blac
 
 - Client: Black Sheep Auto Detailing, military-owned. Official website: https://blacksheepautodetailing.com/
 - Location: 1155 Reed Ave Ste D, Sunnyvale, CA 94086 (same address as the three Sunnyvale 30% pages and the shared `/thank-you.html`).
-- Phone: (408) 915-1488 (`tel:+14089151488`), the Sunnyvale number used on the 30% pages. The Fremont page uses (408) 404-5965.
+- Phone: (408) 538-0502 (`tel:+14085380502`; changed from (408) 915-1488 on 2026-12-10), the Sunnyvale number used on the 30% pages. The Fremont page uses (408) 404-5965.
 - Service and offer: nano ceramic window tint, **$349**, side windows + rear windshield (front windshield not included). Same as the Fremont page.
 - Audience: Sunnyvale, San Jose, Santa Clara and South Bay drivers.
 - CTA: the GHL form (hero card and lower card) and the call buttons.

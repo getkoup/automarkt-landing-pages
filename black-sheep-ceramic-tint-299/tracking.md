@@ -14,7 +14,7 @@
 - The supplied sticky-sidebar configuration is adapted to INLINE layout inside both existing quote cards, with unique iframe IDs. Native `form_embed.js` is included once and handles frame resizing.
 - Cookie-consent attributes retained. Native validation and submission are retained; the landing page now redirects on the verified successful-submit message. No real test lead submitted.
 - Custom CSS source: `ghl-form.css`; changes inside GHL must be published there to affect the iframe.
-- Direct call links: `tel:+14084045965` (408) 404-5965, supplied by the user on 2026-11-26. Replaces 510-391-6010 on the tint page only. `thank-you.html` keeps (408) 915-1488 (`tel:+14089151488`).
+- Direct call links: `tel:+14084045965` (408) 404-5965, supplied by the user on 2026-11-26. Replaces 510-391-6010 on the tint page only. `thank-you.html` showed (408) 915-1488 until 2026-12-10; it now shows (408) 538-0502 (`tel:+14085380502`), the same number as the Sunnyvale pages.
 - Google business link supplied by user: https://share.google/WNLOI7KssYVDi9VTj
 - Instagram supplied by user: https://www.instagram.com/blacksheep_autodetailing/
 - Official website and testimonial source: https://blacksheepautodetailing.com/
