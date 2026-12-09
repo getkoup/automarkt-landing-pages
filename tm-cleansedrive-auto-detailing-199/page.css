@@ -438,9 +438,9 @@ address { font-style: normal; }
 /* Google review stars in Google's yellow */
 .review .stars, .card-proof .stars, .light .review .stars { color: #fbbc04; }
 /* TM form is about 323px tall with its custom CSS: reserve just over that so no gap is left under the button */
-.form-slot, .ghl-form-frame { min-height: 340px; }
+.form-slot, .ghl-form-frame { min-height: 428px; }
 .form-slot.is-ready { min-height: 0; }
-@media (max-width: 600px) { .form-slot, .ghl-form-frame { min-height: 356px; } .form-slot.is-ready { min-height: 0; } }
+@media (max-width: 600px) { .form-slot, .ghl-form-frame { min-height: 444px; } .form-slot.is-ready { min-height: 0; } }
 
 /* Thank-you page */
 .thank-you-main { padding-block: 72px; }
@@ -471,3 +471,78 @@ address { font-style: normal; }
   .brand span { font-size: 13px; }
   .header-call { padding: 8px 9px; font-size: 12px; gap: 6px; }
 }
+
+/* Packages: three full-detail cards, then interior-only / exterior-only as expandable cards */
+.pkg-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: start; }
+.pkg { position: relative; display: flex; flex-direction: column; padding: 30px 26px 26px; border: 1px solid var(--line); border-radius: 18px; background: #fff; box-shadow: 0 1px 2px #0000000d; }
+.pkg.featured { border-color: #03171b; box-shadow: 0 26px 60px #0000001f, 0 0 0 1px #03171b inset; }
+.pkg-tag { position: absolute; top: -12px; left: 24px; padding: 5px 12px; border-radius: 7px; background: #03171b; color: #7fe3f2; font-size: 10px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.pkg-tag.inline { position: static; display: inline-block; margin-left: 8px; padding: 3px 8px; vertical-align: 2px; font-size: 9px; }
+.pkg h3 { font-size: 26px; line-height: 1.1; }
+.pkg h3 small { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-left: 4px; }
+.pkg-time { margin-top: 6px; color: var(--gold); font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.pkg-desc { margin-top: 10px; color: #3d4049; font-size: 14px; }
+.pkg > .pkg-desc { min-height: 72px; }
+.pkg-prices { display: grid; gap: 0; margin: 18px 0 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.pkg-prices div { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 11px 14px; background: var(--surface); }
+.pkg-prices div + div { border-top: 1px solid var(--line); }
+.pkg-prices dt { color: #3d4049; font-size: 13px; font-weight: 600; }
+.pkg-prices dd { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -.01em; }
+.pkg-inc { margin-top: 14px; border-top: 1px solid var(--line); }
+.pkg-inc summary, .pkg-more summary { cursor: pointer; list-style: none; }
+.pkg-inc summary::-webkit-details-marker, .pkg-more summary::-webkit-details-marker { display: none; }
+.pkg-inc summary { display: flex; justify-content: space-between; align-items: center; padding: 14px 2px; font-size: 14px; font-weight: 700; }
+.pkg-inc summary::after { content: '+'; color: var(--gold); font-size: 20px; line-height: 1; transition: transform .2s ease; }
+.pkg-inc[open] summary::after { transform: rotate(45deg); }
+.pkg-inc h4, .pkg-mini .pkg-list { margin-top: 14px; }
+.pkg-inc h4 { margin: 6px 0 8px; font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+.pkg-inc ul + h4 { margin-top: 18px; }
+.pkg-list { display: grid; gap: 7px; color: #3d4049; font-size: 13.5px; line-height: 1.45; }
+.pkg-list li { position: relative; padding-left: 20px; }
+.pkg-list li::before { content: '✓'; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+.pkg-inc .pkg-list:last-child { padding-bottom: 8px; }
+.pkg .button { margin-top: 18px; width: 100%; }
+.pkg-more-head { margin: 56px 0 20px; }
+.pkg-more-head h3 { font-size: 24px; }
+.pkg-more-head p { margin-top: 6px; color: var(--muted); font-size: 15px; }
+.pkg-more-grid { display: grid; gap: 14px; }
+.pkg-more { border: 1px solid var(--line); border-radius: 16px; background: #fff; box-shadow: 0 1px 2px #0000000d; }
+.pkg-more[open] { border-color: var(--line-2); }
+.pkg-more summary { display: flex; align-items: center; gap: 16px; padding: 18px 22px; }
+.pkg-more .icon { display: grid; place-items: center; flex: none; width: 46px; height: 46px; border-radius: 12px; background: #03171b; color: #1fb8d3; font-size: 20px; }
+.pkg-more-title { display: grid; flex: 1; min-width: 0; }
+.pkg-more-title strong { font-size: 18px; line-height: 1.3; }
+.pkg-more-title small { color: var(--muted); font-size: 13.5px; }
+.pkg-more-cta { flex: none; display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border: 1px solid var(--line-2); border-radius: 10px; font-size: 13px; font-weight: 700; white-space: nowrap; }
+.pkg-more-cta::after { content: '+'; color: var(--gold); font-size: 18px; line-height: 1; transition: transform .2s ease; }
+.pkg-more[open] .pkg-more-cta::after { transform: rotate(45deg); }
+.pkg-more summary:hover .pkg-more-cta { border-color: var(--text); }
+.pkg-more-body { display: grid; gap: 14px; padding: 4px 22px 22px; }
+.pkg-more-body.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.pkg-more-body.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pkg-mini { padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.pkg-mini h4 { margin: 0; font-size: 18px; font-weight: 800; }
+.pkg-mini .pkg-prices div { background: #fff; }
+.pkg-mini .pkg-prices dd { font-size: 17px; }
+.pkg-note { margin-top: 28px; color: var(--muted); font-size: 13.5px; text-align: center; }
+@media (max-width: 980px) {
+  .pkg-grid, .pkg-more-body.three { grid-template-columns: minmax(0, 1fr); }
+  .pkg-grid { gap: 26px; max-width: 560px; margin-inline: auto; }
+  .pkg > .pkg-desc { min-height: 0; }
+}
+@media (max-width: 700px) {
+  .pkg-more-body.two { grid-template-columns: minmax(0, 1fr); }
+  .pkg-more summary { flex-wrap: wrap; padding: 16px; gap: 12px 14px; }
+  .pkg-more-cta { width: 100%; justify-content: center; }
+  .pkg-more-body { padding: 2px 14px 16px; }
+  .pkg { padding: 28px 20px 22px; }
+  .pkg-more-head { margin-top: 44px; }
+}
+
+.pkg-mini { display: flex; flex-direction: column; }
+.pkg-mini .pkg-list { margin-bottom: 18px; }
+.pkg-mini .pkg-pick { margin-top: auto; min-height: 46px; background: #fff; }
+
+/* Hero "View packages" button and anchor offset under the sticky header */
+.hero-buttons .button.ghost { background: #ffffff0f; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+#packages { scroll-margin-top: 70px; }

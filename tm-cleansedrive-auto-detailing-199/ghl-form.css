@@ -1,5 +1,5 @@
-/* TM CLEANSEDRIVE: MOBILE DETAILING ($20 off first detail, packages from $199): COMPLETE REPLACEMENT FORM CSS.
-   Form: (pending) TM Cleansedrive detailing form. Fields: Full Name -> Phone -> Vehicle year, make and model.
+/* TM CLEANSEDRIVE: MOBILE DETAILING ($20 off first detail): COMPLETE REPLACEMENT FORM CSS.
+   Form: JkVdORXNs915FSnZugtA "Detailing (Google) - $20 off - Copy". Fields: Full Name -> Phone -> Car Details -> Package (dropdown).
    Set the native submit button text to: Claim $20 off ↗
    Select ALL existing form Custom CSS and replace it with this entire file.
    Paste CSS only, without <style> tags, then Save and Publish.
@@ -155,6 +155,98 @@ html body #_builder-form .form-builder--item .iti--show-selected-dial-code input
   border-radius: 10px !important;
   font: 500 16px/1.5 var(--tm-font) !important;
 }
+
+/* 4b. Package dropdown (GHL "Single Dropdown", query key: package): same glass field, dark option list. */
+html body #_builder-form .form-builder--item .multiselect.multi_select_form {
+  background: transparent !important;
+  border: 0 !important;
+  box-sizing: border-box !important;
+  min-height: 50px !important;
+  color: var(--tm-text) !important;
+  font: 500 16px/1.5 var(--tm-font) !important;
+}
+html body #_builder-form .form-builder--item .multiselect.multi_select_form .multiselect__tags {
+  box-sizing: border-box !important;
+  min-height: 50px !important;
+  padding: 12px 44px 12px 14px !important;
+  background: var(--tm-field) !important;
+  border: 1px solid var(--tm-border) !important;
+  border-radius: var(--tm-radius) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12) !important;
+  transition: border-color .2s, background-color .2s, box-shadow .2s;
+}
+html body #_builder-form .form-builder--item .multiselect.multi_select_form:hover .multiselect__tags { border-color: var(--tm-border-hover) !important; }
+html body #_builder-form .form-builder--item .multiselect.multi_select_form.multiselect--active .multiselect__tags {
+  background: var(--tm-field-focus) !important;
+  border-color: var(--tm-teal-hi) !important;
+  box-shadow: 0 0 0 3px rgba(31, 184, 211, .22), inset 0 1px 0 rgba(255, 255, 255, .12) !important;
+}
+html body #_builder-form .form-builder--item .multiselect.multi_select_form .multiselect__single,
+html body #_builder-form .form-builder--item .multiselect.multi_select_form .multiselect__placeholder {
+  display: block !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: var(--tm-text) !important;
+  font: 500 16px/1.5 var(--tm-font) !important;
+}
+html body #_builder-form .form-builder--item .multiselect.multi_select_form .multiselect__placeholder { color: var(--tm-placeholder) !important; }
+/* The dropdown's hidden search box must not look like a second field. */
+html body #_builder-form .form-builder--item .multiselect input.multiselect__input[type] {
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: var(--tm-text) !important;
+  width: 0 !important;
+}
+html body #_builder-form .form-builder--item .multiselect.multiselect--active input.multiselect__input[type] { width: 100% !important; position: static !important; }
+#_builder-form .multiselect__select {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  top: 1px !important;
+  right: 1px !important;
+  height: 48px !important;
+  width: 44px !important;
+  padding: 0 !important;
+  transform: none !important;
+}
+#_builder-form .multiselect__select::before {
+  position: static !important;
+  margin: 0 !important;
+  border-style: solid !important;
+  border-width: 6px 5px 0 !important;
+  border-color: var(--tm-teal-hi) transparent transparent !important;
+  transition: transform .2s;
+}
+#_builder-form .multiselect--active .multiselect__select::before { transform: rotate(180deg); }
+/* The option list opens upward so the page's fixed-height form frame never clips it. */
+#_builder-form .multiselect__content-wrapper {
+  top: auto !important;
+  bottom: 100% !important;
+  max-height: 250px !important;
+  margin: 0 0 6px !important;
+  background: var(--tm-field-solid) !important;
+  border: 1px solid var(--tm-border) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .45) !important;
+}
+#_builder-form .multiselect__option {
+  min-height: 0 !important;
+  padding: 11px 14px !important;
+  background: transparent !important;
+  color: var(--tm-text) !important;
+  font: 500 15px/1.4 var(--tm-font) !important;
+  white-space: normal !important;
+}
+#_builder-form .multiselect__option::after { display: none !important; }
+#_builder-form .multiselect__option--highlight { background: #173a42 !important; color: #fff !important; }
+#_builder-form .multiselect__option--selected { background: #0e3038 !important; color: var(--tm-teal-hi) !important; font-weight: 700 !important; }
 
 /* 5. Checkboxes, consent and help text: readable on glass, never hidden. */
 #_builder-form input[type="checkbox"], #_builder-form input[type="radio"] {
