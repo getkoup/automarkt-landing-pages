@@ -29,6 +29,7 @@ Copied from `black-sheep-auto-detailing` section by section: offer ribbon, heade
 ## Mobile detailing (added 2026-12-09, user request)
 - Source: the "Prefer Mobile Detailing?" block on https://aaqualityautospa.com/auto-detailing ("Prefer detailing at your home or office? ... brings full mobile detailing service to you.") and the sister site aaqualityautodetailing.com ("water & power included").
 - Added inside existing sections only, no new section and no layout change: hero bullet, services intro, "Why detailing matters" paragraph, gallery intro + one tile, reason 05, one FAQ, the "Visit the shop" service-area line.
+- 2026-12-09 (later, user request): the small note under the gallery was replaced by a full "Mobile Auto Detailing Service" split section (`#mobile`) between "Why detailing matters" and the gallery, same layout as the "Why detailing matters" block. Headline and "Serving Richmond, Rosenberg and Fort Bend County." line supplied by the user. Side image `detail-mobile-foam.webp` supplied by the user (foam-covered sedan in a driveway), cropped to 717x896 so the sister company's sign and phone number on the left are out of frame.
 - All phone numbers, the offer and the form are unchanged. Mobile leads use the same form and (832) 993-8411; the sister company's number and link are not on the page.
 
 ## Pending
