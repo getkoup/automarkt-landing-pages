@@ -1,4 +1,4 @@
-# Netlify hosting — TM Cleansedrive mobile detailing ($20 off first detail, packages from $199)
+# Netlify hosting — TM Cleansedrive mobile detailing ($20 off first detail)
 
 - Project: `tm-cleansedrive-auto-detailing-199`
 - Project ID: `695f00e7-d5f7-4a6d-bc93-46cc00690993`

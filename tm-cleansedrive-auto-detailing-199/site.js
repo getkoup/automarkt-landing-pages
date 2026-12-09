@@ -77,4 +77,18 @@
       seen.observe(slot);
     } else startTimers();
   });
+
+  // Package buttons: put the chosen package in the page URL and reload the GHL form frames.
+  // The form reads ?package=… from the parent page when it loads and selects that option.
+  document.querySelectorAll('[data-package]').forEach(link => link.addEventListener('click', () => {
+    const url = new URL(location.href);
+    if (url.searchParams.get('package') === link.dataset.package) return;
+    url.searchParams.set('package', link.dataset.package);
+    url.hash = '';
+    history.replaceState(null, '', url);
+    document.querySelectorAll('iframe.ghl-form-frame').forEach(frame => {
+      if (frame.getAttribute('loading') === 'lazy' && !frame.closest('.form-slot.is-ready')) return; // not loaded yet: it will read the URL itself
+      frame.src = frame.src;
+    });
+  }));
 })();
