@@ -23,7 +23,13 @@ Copied from `black-sheep-auto-detailing` section by section: offer ribbon, heade
 - Hero background: `hero-bay-wide.webp` (1774x887) and `hero-bay-tall.webp` (900x1125, phones). Source: A&A site photo 1236f3b8 (red Lamborghini Urus in the hexagon-lit bay, only 1024x768), widened on 2026-12-08 with ChatGPT Image (via Codex) at the user's request: the shop was extended to the left (desktop) and upward (phone). The car is the real customer car, but the AI pass subtly re-rendered its reflections and wheel detail, so treat it as an enhanced photo; replace it with a real wide shot if A&A supplies one.
 - `hero-detailing.webp` (a188bd0c, front view of the red Urus) is now only used in the gallery.
 - `detail-hand-wash.webp`: 858f9dc4, classic car hand wash. `detail-classic-gloss.webp`: 2cd2f90d. `detail-interior.webp`: b1b9ba3d, Lamborghini interior. `shop-bays.webp`: a403e2f7, inside the shop.
-- Not used: the mobile-detailing photos (664b4b16, 10d4845d, 26471267). They belong to the sister company A&A Quality Auto Detailing, show a different phone number and are not shop work.
+- `detail-mobile-interior.webp`: 10d4845d (750x913), mobile interior detail in a customer's driveway, added to the gallery 2026-12-09 in place of the duplicate hand-wash tile (the hand-wash photo stays in the "Why detailing matters" block).
+- Not used: mobile photos 664b4b16 and 26471267. Their sign shows the sister company's phone number (281-660-8618), which must not appear on this page.
+
+## Mobile detailing (added 2026-12-09, user request)
+- Source: the "Prefer Mobile Detailing?" block on https://aaqualityautospa.com/auto-detailing ("Prefer detailing at your home or office? ... brings full mobile detailing service to you.") and the sister site aaqualityautodetailing.com ("water & power included").
+- Added inside existing sections only, no new section and no layout change: hero bullet, services intro, "Why detailing matters" paragraph, gallery intro + one tile, reason 05, one FAQ, the "Visit the shop" service-area line.
+- All phone numbers, the offer and the form are unchanged. Mobile leads use the same form and (832) 993-8411; the sister company's number and link are not on the page.
 
 ## Pending
 - GHL form `z3i3v4EuDYpon0FvkCMl` embedded in both cards (see tracking.md). In GHL: change the submit text to "Claim up to 30% off ↗", set the default phone country to US, and replace "ourcompany" in the consent text with A&A Quality Auto Spa. Form CSS reference: `ghl-form.css` / `ghl-form.md`.
