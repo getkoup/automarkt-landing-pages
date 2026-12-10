@@ -39,3 +39,10 @@
   to = "https://mango-hand-car-wash-ppf-1299.netlify.app/:splat"
   status = 200
   force = true
+
+# $399 10-Year Ceramic Coating (Meta) lives in its own Netlify project.
+[[redirects]]
+  from = "/cc-399/*"
+  to = "https://mango-hand-car-wash-cc-399.netlify.app/:splat"
+  status = 200
+  force = true
