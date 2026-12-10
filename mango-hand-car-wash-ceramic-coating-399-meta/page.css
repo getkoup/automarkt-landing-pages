@@ -151,7 +151,7 @@ address { font-style: normal; line-height: 1.7; }
 .reason p { margin-top: 12px; font-size: 13px; color: var(--muted); }
 .portfolio-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
 .portfolio-grid img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
-.portfolio-grid figure:first-child img { object-position: 59% center; }
+.portfolio-grid figure:first-child img { object-position: center; }
 .portfolio-grid figcaption { display: flex; justify-content: space-between; gap: 10px; padding-top: 13px; color: var(--muted); font-size: 11px; line-height: 1.6; }
 .portfolio-grid figcaption > span:last-child { color: #ffffff; }
 #portfolio > .fine-print { margin-top: 22px; }
