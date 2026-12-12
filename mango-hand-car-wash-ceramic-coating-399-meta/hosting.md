@@ -36,4 +36,4 @@ A change to the proxy rule needs a redeploy of the $99 project (see `mango-hand-
 
 ## Forms and confirmation
 - GHL form `u0mA08y94UG8ZhCrMDHh` in the hero and lower cards. Successful submissions go to this project's own `thank-you.html`, so the page does not depend on the $99 project's thank-you page.
-- No tracking tags (see `tracking.md`).
+- Meta Pixel `861708163241145` on both pages; no Google tags (see `tracking.md`).
