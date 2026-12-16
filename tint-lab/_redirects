@@ -1,3 +1,6 @@
+/jersey-village/cc/*  https://tint-lab-nano-ceramic-tint-199.netlify.app/jersey-village/:splat  200!
+/memorial/cc/*  https://tint-lab-nano-ceramic-tint-199.netlify.app/memorial/:splat  200!
+/galleria/cc/*  https://tint-lab-nano-ceramic-tint-199.netlify.app/galleria/:splat  200!
 /jersey-village/thank-you.html  /thank-you  301
 /jersey-village/thank-you       /thank-you  301
 /memorial/thank-you.html  /thank-you  301
