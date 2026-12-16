@@ -1,6 +1,12 @@
 # Tracking: tint-lab-nano-ceramic-tint-199
 
-None supplied for these pages, none added. The Google tags on the older `tint-lab/` pages were not copied.
+| Location | Meta Pixel |
+|---|---|
+| Galleria | `1508065901526461`, supplied by the user 2026-12-17 for Galleria only. `galleria/index.html`: PageView. `galleria/thank-you.html`: PageView + `Lead` (reached only after a successful submission) |
+| Jersey Village | not supplied |
+| Memorial | not supplied |
+
+Do not copy one location's pixel to another. No Google tags: the ones on the older `tint-lab/` pages were not copied.
 
 | Location | Form | GHL location |
 |---|---|---|
