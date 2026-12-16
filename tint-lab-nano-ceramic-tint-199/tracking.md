@@ -3,7 +3,7 @@
 | Location | Meta Pixel |
 |---|---|
 | Galleria | `1508065901526461`, supplied by the user 2026-12-17 for Galleria only. `galleria/index.html`: PageView. `galleria/thank-you.html`: PageView + `Lead` (reached only after a successful submission) |
-| Jersey Village | not supplied |
+| Jersey Village | `1494942135942006`, supplied by the user 2026-12-17 for Jersey Village only. `jersey-village/index.html`: PageView. `jersey-village/thank-you.html`: PageView + `Lead` (reached only after a successful submission) |
 | Memorial | `1700436705030316`, supplied by the user 2026-12-17 for Memorial only. `memorial/index.html`: PageView. `memorial/thank-you.html`: PageView + `Lead` (reached only after a successful submission) |
 
 Do not copy one location's pixel to another. No Google tags: the ones on the older `tint-lab/` pages were not copied.
