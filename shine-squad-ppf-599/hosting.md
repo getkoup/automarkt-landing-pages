@@ -28,3 +28,7 @@ netlify deploy --prod --no-build --dir dist --site 1b5586a1-ee48-4c67-ab10-9625a
 ```
 
 `build.mjs` copies only the two pages, `thank-you.css`, the three scripts and the `assets/` files they reference (including the review photos named in `site.js`). Research, tracking, hosting notes and `ghl-form.css` are not published.
+
+## /cc proxy (2026-12-16)
+
+`netlify.toml` proxies `shinesquad.getkoup.com/cc/*` to the `shine-squad-ceramic-coating-599` project and redirects `/ceramic-coating/*` to `/cc/`. No PPF page changed.

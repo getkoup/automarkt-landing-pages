@@ -1,3 +1,16 @@
 [build]
   command = "node build.mjs"
   publish = "dist"
+
+# $599 Ceramic Coating lives in its own Netlify project.
+[[redirects]]
+  from = "/cc/*"
+  to = "https://shine-squad-ceramic-coating-599.netlify.app/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/ceramic-coating/*"
+  to = "/cc/:splat"
+  status = 301
+  force = true
