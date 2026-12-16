@@ -11,7 +11,7 @@ Built 2026-12-16 from the client's message relayed by the user. Layout follows t
 
 ## Still open
 - Confirm the $445 regular price. The user gave it 2026-12-16 as "something like 445 total"; shown as one crossed-out regular package price, per the brief's fallback. No separate window prices supplied.
-- A real before-and-after pair (same car). None found; see Sources. The slot shows finished customer cars, not labelled before/after.
+- A real before-and-after pair (same car). None found; see Sources. The slot shows one finished car from Instagram, not labelled before/after.
 - Tracking, if any.
 - To confirm: front windshield price, old-tint removal cost, lifetime warranty terms, $445 the same at all three locations, Galleria phone.
 
@@ -21,6 +21,7 @@ Built 2026-12-16 from the client's message relayed by the user. Layout follows t
 - The Galleria Google listing shows a different phone, (713) 829-5969. The pages use (832) 990-8365.
 - Memorial and Galleria "included" photos come from each location's Google listing.
 - Before/after: none found 2026-12-16 on the website, its videos, the listing photos, or the photos in the five reviews per location Google shows signed out. The linked Instagram (@trytintlab) is unavailable.
-- Customer photos (Kevin Amphy, Antonio Arce, Javier Guerra, Cynthia Falcon) come from their own Google reviews.
+- Customer photos in the review cards (Kevin Amphy, Antonio Arce, Javier Guerra, Cynthia Falcon) come from their own Google reviews.
+- Client feedback 2026-12-17: replace the "Real cars. Finished tint." and gallery photos with Instagram ones. All three pages now use four posts from @tintlabmemorial, supplied by the user: `DWAgBSQEdaS` (finished tint), `DWAh-XikTdn` (Mercedes), `DWAgYzIEe2E` (GMC), `DWAh0uqkbRD` (film cutting). The website gallery photos and large review photos were removed.
 - trytintlab.com: install time (1.5 to 2 hours), Texas 25% VLT minimum on front side windows, photos. Logo from `tint-lab/assets`. Fonts match the Mango layout (Alata, Inter).
 - Hero line "Sides + rear windshield included. Lifetime warranty." removed at the user's request 2026-12-16; the hero checklist card already says it.
