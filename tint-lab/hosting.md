@@ -24,3 +24,6 @@ From synced `main`, in `tint-lab/`. `build.mjs` packages the hub and runs each l
 node build.mjs
 netlify deploy --prod --no-build --dir dist --site 6c4abe6c-41cf-4249-bfd0-9f84deb6bef7
 ```
+
+## /cc proxies (2026-12-16)
+`_redirects` proxies `/jersey-village/cc/*`, `/memorial/cc/*` and `/galleria/cc/*` to the separate `tint-lab-nano-ceramic-tint-199` project ($199 any size, any shade, Meta). No page in this folder changed.
