@@ -1,10 +1,11 @@
 # Tracking: shine-squad-ceramic-coating-599
 
-None supplied, none added. Nothing was copied from the source page (its pixel and form were removed).
+Nothing was copied from the source page (its pixel and form were removed).
 
 | Item | Status |
 |---|---|
-| GTM / Google Ads / Meta pixel | not supplied |
+| Meta Pixel | `2064403010742517`, supplied by the user 2026-12-17 for this page only (not the PPF page). `index.html`: PageView. `thank-you.html`: PageView + `Lead` (reached only after a successful submission) |
+| GTM / Google Ads | not supplied |
 | GHL form | `Wr4FkMLuEXQxBUV3XqFZ` ("Ceramic Coating - 599 [ Meta ]"), location `q4l6gQNWJNK9YrvaomdH`; supplied 2026-12-16; inline in the hero and lower cards. `ghl-thanks.js` opens `thank-you.html` after a confirmed submission |
 | Call link | `tel:+19709006054` |
 
