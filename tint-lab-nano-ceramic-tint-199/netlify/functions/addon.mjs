@@ -1,4 +1,4 @@
-// POST <location>/api/addon  {calendarId, appointmentId, contactId}
+// POST <location>/199/api/addon  {calendarId, appointmentId, contactId}
 // Adds the front windshield add-on line to an appointment that was just booked on one of this
 // project's three $199 calendars. Each location's GHL private integration token lives only in
 // this Netlify project's environment variables, never in the page.

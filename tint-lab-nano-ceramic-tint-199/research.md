@@ -12,7 +12,6 @@ Built 2026-12-16 from the client's message relayed by the user. Layout follows t
 ## Still open
 - Confirm the $445 regular price. The user gave it 2026-12-16 as "something like 445 total"; shown as one crossed-out regular package price, per the brief's fallback. No separate window prices supplied.
 - A real before-and-after pair (same car). None found; see Sources. The slot shows one finished car from Instagram, not labelled before/after.
-- Tracking, if any.
 - To confirm: front windshield price, old-tint removal cost, lifetime warranty terms, $445 the same at all three locations, Galleria phone.
 
 ## Sources
@@ -26,7 +25,11 @@ Built 2026-12-16 from the client's message relayed by the user. Layout follows t
 - trytintlab.com: install time (1.5 to 2 hours), Texas 25% VLT minimum on front side windows, photos. Logo from `tint-lab/assets`. Fonts match the Mango layout (Alata, Inter).
 - Hero line "Sides + rear windshield included. Lifetime warranty." removed at the user's request 2026-12-16; the hero checklist card already says it.
 
-## Booking and windshield add-on on the thank-you pages (2026-12-18)
+## Two versions per location (2026-12-18)
+
+The original `/<location>/cc/` keeps its Meta Pixel and the earlier thank-you page with a phone button and directions. The separate `/<location>/cc/199/` version uses the same offer, location details and forms. Its landing and thank-you pages omit Meta tracking.
+
+## Booking and windshield add-on for `/cc/199/` only
 - Requested by the user: "Book Now" on the thank-you page, then "add windshield for just $99, usually $200", paid at the visit. The user chose to show these prices on the thank-you page.
 - Written as the **front** windshield, because the rear one is already in the $199 offer.
 - The user asked to publish it on 2026-12-18. $99 and the $200 regular price have not been confirmed by Tint Lab.
