@@ -1,25 +1,28 @@
-// Package only the public files of each location page into dist/<location>/.
-// Notes and ghl-form.css are never published.
-import { readdir, mkdir, rm, copyFile, writeFile } from 'node:fs/promises';
+// Assemble the two independent Tint Lab offers under the existing /<location>/cc/* proxy.
+import { cp, mkdir, rm, copyFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root = dirname(fileURLToPath(import.meta.url));
 const output = resolve(root, 'dist');
 await rm(output, { recursive: true, force: true });
-let count = 0;
-for (const location of ['jersey-village', 'memorial', 'galleria']) {
-  for (const folder of ['', 'assets']) {
-    const from = resolve(root, location, folder);
-    const to = resolve(output, location, folder);
-    await mkdir(to, { recursive: true });
-    for (const entry of await readdir(from, { withFileTypes: true })) {
-      if (!entry.isFile()) continue;
-      await copyFile(resolve(from, entry.name), resolve(to, entry.name));
-      count++;
-    }
+const files = ['index.html', 'thank-you.html', 'ghl-thanks.js', 'page.css', 'site.js',
+  'review-variants.css', 'review-variants.js'];
+const redirects = [];
+
+async function packagePage(source, destination, publicFiles) {
+  await mkdir(destination, { recursive: true });
+  for (const file of publicFiles) {
+    await copyFile(resolve(source, file), resolve(destination, file));
   }
+  await cp(resolve(source, 'assets'), resolve(destination, 'assets'), { recursive: true });
 }
-// Each page's api/addon goes to the add-on function (netlify/functions/addon.mjs).
-await writeFile(resolve(output, '_redirects'),
-  ['jersey-village', 'memorial', 'galleria'].map(location => `/${location}/api/addon  /.netlify/functions/addon  200!`).join('\n') + '\n');
-console.log(`Packaged ${count} public files in ${output}`);
+
+for (const location of ['jersey-village', 'memorial', 'galleria']) {
+  const destination = resolve(output, location);
+  await packagePage(resolve(root, location), destination, files);
+  const bookingPage = resolve(dirname(root), `tint-lab-${location}-cc-199`);
+  await packagePage(bookingPage, resolve(destination, '199'), [...files, 'booking.js']);
+  redirects.push(`/${location}/199/api/addon  /.netlify/functions/addon  200!`);
+}
+await writeFile(resolve(output, '_redirects'), redirects.join('\n') + '\n');
+console.log(`Packaged both versions for all three Tint Lab locations in ${output}`);

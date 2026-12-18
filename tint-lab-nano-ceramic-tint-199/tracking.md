@@ -20,7 +20,10 @@ Call link on all three pages: `tel:+18329908365`.
 
 `ghl-form.css` is the complete Custom CSS for all three location forms (Styles -> Advanced -> Custom CSS). Transparent background, so the page's glass card shows through. Fields: Full Name, Phone, Car Details, one column. Button: "Book Now". Outer padding and top margin 0.
 
-## Booking calendars and windshield add-on on thank-you.html
+## Booking calendars and windshield add-on for `/<location>/cc/199/` only
+
+The original `/<location>/cc/` pages retain the pixels above and the call and directions confirmation. Each new booking page uses the same location's form and its own confirmation. Neither page in the booking flow includes a Meta Pixel or Google tag.
+
 | Location | GHL calendar | Token (Netlify env var) |
 |---|---|---|
 | Jersey Village | `dpuy1RJG2Pwqt3D4KRxo` ("TINT $199") | `TINTLAB_GHL_TOKEN_JERSEY_VILLAGE` |
@@ -28,5 +31,5 @@ Call link on all three pages: `tel:+18329908365`.
 | Galleria | `DkqzXOth9Sl5heBXHR0I` ("Tint 199 Galleria") | `TINTLAB_GHL_TOKEN_GALLERIA` |
 
 - "Book Now" opens that location's calendar in place. `booking.js` shows the $99 front windshield offer only after GHL posts `msgsndr-booking-complete` for that calendar, and keeps the appointment ID GHL sends in `set-sticky-contacts`.
-- "Yes, add it" posts to `<location>/api/addon` (the Netlify function `netlify/functions/addon.mjs`). It adds "ADD-ON: Front windshield $99 (usually $200), due at visit…" to that appointment's description, keeping anything already there. It accepts only the three calendars above and only appointments booked in the last 30 minutes. If it cannot confirm the save, the page asks the customer to call.
+- "Yes, add it" posts to `/<location>/cc/199/api/addon` (the Netlify function `netlify/functions/addon.mjs`). It adds "ADD-ON: Front windshield $99 (usually $200), due at visit…" to that appointment's description, keeping anything already there. It accepts only the three calendars above and only appointments booked in the last 30 minutes. If it cannot confirm the save, the page asks the customer to call.
 - Tokens: a GHL private integration "Koup booking add-on" in each location's sub-account, created 2026-12-18 with only View Calendars, View/Edit Calendar Events and View Contacts. Values are stored only in the Netlify project's environment variables, never in Git or the page.
