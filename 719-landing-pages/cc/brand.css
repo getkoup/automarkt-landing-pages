@@ -157,17 +157,11 @@ body.customs-page .daylight-copy h1 { font-size: clamp(36px, 4.1vw, 58px); }
   body.customs-page .button:hover { transform: none; filter: none; }
 }
 
-/* Mobile: header stays pinned to the top, quote CTA + address pinned to the bottom. */
-.mobile-cta { display: none; }
+/* Mobile header on the thank-you page. */
 @media (max-width: 760px) {
   html { scroll-padding-top: 96px; }
   body.customs-page .site-header { position: sticky; top: 0; z-index: 50; background: #fff; }
   body.customs-page .header-call { background: var(--accent); color: var(--on-accent); padding: 0 16px; font-weight: 800; }
-  body.customs-page:not(.thank-you-page) { padding-bottom: calc(108px + env(safe-area-inset-bottom)); }
-  .mobile-cta { display: block; position: fixed; inset: auto 0 0; z-index: 50; padding: 10px 20px calc(14px + env(safe-area-inset-bottom)); background: #15232b; border-top: 1px solid #2c3d47; box-shadow: 0 -8px 24px rgb(0 0 0 / .18); }
-  .mobile-cta address { font-style: normal; font-size: 11px; line-height: 1.4; color: #c4d2d9; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 9px; }
-  .mobile-cta address span { color: #4fc3e3; font-size: 8px; vertical-align: 1px; margin-right: 3px; }
-  body.customs-page .mobile-cta .button { display: flex; justify-content: center; gap: 14px; width: 100%; min-height: 52px; font-size: 13px; }
 }
 body.customs-page :is(#hero-quote, .ghl-quote):focus { outline: none; }
 
