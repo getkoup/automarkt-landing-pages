@@ -19,3 +19,14 @@ Supplied by the user 2026-12-16; each is in the hero and lower cards. `ghl-thank
 Call link on all three pages: `tel:+18329908365`.
 
 `ghl-form.css` is the complete Custom CSS for all three location forms (Styles -> Advanced -> Custom CSS). Transparent background, so the page's glass card shows through. Fields: Full Name, Phone, Car Details, one column. Button: "Book Now". Outer padding and top margin 0.
+
+## Booking calendars and windshield add-on on thank-you.html
+| Location | GHL calendar | Token (Netlify env var) |
+|---|---|---|
+| Jersey Village | `dpuy1RJG2Pwqt3D4KRxo` ("TINT $199") | `TINTLAB_GHL_TOKEN_JERSEY_VILLAGE` |
+| Memorial | `6mOC5dPgOebbMKGhBx6u` ("TINT $199 Summer Special.") | `TINTLAB_GHL_TOKEN_MEMORIAL` |
+| Galleria | `DkqzXOth9Sl5heBXHR0I` ("Tint 199 Galleria") | `TINTLAB_GHL_TOKEN_GALLERIA` |
+
+- "Book Now" opens that location's calendar in place. `booking.js` shows the $99 front windshield offer only after GHL posts `msgsndr-booking-complete` for that calendar, and keeps the appointment ID GHL sends in `set-sticky-contacts`.
+- "Yes, add it" posts to `<location>/api/addon` (the Netlify function `netlify/functions/addon.mjs`). It adds "ADD-ON: Front windshield $99 (usually $200), due at visit…" to that appointment's description, keeping anything already there. It accepts only the three calendars above and only appointments booked in the last 30 minutes. If it cannot confirm the save, the page asks the customer to call.
+- Tokens: a GHL private integration "Koup booking add-on" in each location's sub-account, created 2026-12-18 with only View Calendars, View/Edit Calendar Events and View Contacts. Values are stored only in the Netlify project's environment variables, never in Git or the page.
