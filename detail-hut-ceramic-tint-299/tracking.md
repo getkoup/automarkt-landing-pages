@@ -23,7 +23,7 @@ Google Tag Manager added 2026-11-27 (two containers, user-supplied). No other ad
 
 Links on the page:
 - Google listing (user-supplied): https://share.google/QtkpSv0WoEDjkHouE
-- Phone: `tel:+15104554554`
+- Phone: `tel:+15105097694`
 
 ## Google Tag Manager (user-supplied 2026-11-27)
 - Containers: `GTM-NCDMG84Q` and `GTM-KXL4HXC5`, both on `index.html` and `thank-you.html`.

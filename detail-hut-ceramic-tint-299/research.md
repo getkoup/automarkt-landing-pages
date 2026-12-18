@@ -28,7 +28,7 @@ There are no percentages or brand specs. Customers are told to ask for the exact
 ## Business facts (Google listing, checked 2026-11-27)
 - Address: **4021 Clipper Ct, Fremont, CA 94538**, United States.
   - Note: the Facebook bio still shows an older address (46560 Fremont Blvd Ste 118). The page uses the Google listing address.
-- Phone: **(510) 455-4554** (`tel:+15104554554`).
+- Landing page phone supplied by the client on 2026-12-19 is **(510) 509-7694** (`tel:+15105097694`).
 - Hours: **open daily, 9 am – 6 pm**. Google warned that Black Friday might change the hours.
 - Rating: **4.8★ from 66 Google reviews** (63 five-star, 3 one-star).
   - Client request (2026-11-27): show the **4.8★ rating only**, never the review count, anywhere on the page.
