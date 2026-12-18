@@ -1,6 +1,7 @@
 # Form integration and tracking
 
-- **No ad tracking installed.** No GTM, Google Ads, GA or Meta pixel on the landing or thank-you page. Do not copy the ceramic page's IDs unless the user says to.
+- **Meta Pixel** (provided 2026-12-18) — `1424487996503427` on `https://powerpro.getkoup.com/front-bumper/` only. `index.html` loads `https://connect.facebook.net/en_US/fbevents.js` and tracks one `PageView` after any trailing-slash redirect. With JavaScript disabled, the fallback image uses `https://www.facebook.com/tr?id=1424487996503427&ev=PageView&noscript=1`.
+- No Lead event, GTM, Google Ads or GA. The thank-you page has no ad tracking.
 - **GHL form:** user-supplied native form `cOK1P8DdUM19vzLVdGrY`, "Front Bumper - 599", in location `oYUgKRDnaCSzoIOlMp7d` (read from the published widget on 2026-12-02). Embedded inline in the hero card (`#quote`) as iframe `inline-cOK1P8DdUM19vzLVdGrY`, with one `form_embed.js` loader. The supplied `data-layout` was dropped so the iframe stays mounted in the card (same as `dapper-pros-ppf-499`).
 - **Published fields:** Full Name *, Phone *, Car Details * (placeholder "Year, Make, Model of Vehicle?"). Button: "Claim My $599 Offer". The published form already contains this folder's `ghl-form.css`. Its own on-submit setting shows the message "Thanks. We'll reach out shortly."; the page redirects before that matters.
 - **Fast load / no inner scrollbar:** preconnects + high-priority preload of `form_embed.js`; `form-ui.js` shows a shimmer until GHL reveals the form, a call/text fallback after 8s, and keeps `scrolling="no"`. Frame reserves 376px (392px on phones ≤560px).
