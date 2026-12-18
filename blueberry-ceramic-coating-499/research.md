@@ -41,6 +41,6 @@ Copied from `hp-details-ceramic-coating-499` (hero + offer card, trust strip, be
 - Chloe Byrd, Faith Reeves-Austin, Shannon Wilson (text only)
 
 ## To confirm with the client
-1. Phone: page uses (619) 639-4169 (Google listing). Studio line is 619-304-7273. Which should ring?
+1. ~~Phone~~ Resolved 2026-12-19: client asked for the company name to read Blueberry Auto Spa and the phone to be the shop line (619) 304-7273. Page and thank-you page now use both. Blueberry Mobile Detailing is still named where the Google reviews are credited (they sit on that profile) and in the "from the owners of" lines.
 2. Exactly what the $499 includes (vehicle size limits, whether any paint correction is included, coating brand).
 3. GHL form `lU6kB7GuNpdYYqi9Cr7f` is embedded; send one test lead to confirm it reaches GHL and redirects to the thank-you page.
