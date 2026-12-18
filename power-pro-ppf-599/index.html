@@ -2,9 +2,6 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<!-- Served at powerpro.getkoup.com/front-bumper/ through a proxy. Relative asset paths need the trailing
-     slash, so add it (keeping ?gclid/UTMs) when a visitor lands on /front-bumper without one. -->
-<script>(function(l){if(!/\/$|\.html$/.test(l.pathname))l.replace(l.pathname+'/'+l.search+l.hash)})(location)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>$599 Front Bumper PPF | Power Pro Studios Northglenn</title>
 <link rel="canonical" href="https://powerpro.getkoup.com/front-bumper/">
@@ -17,6 +14,24 @@
 <link rel="preconnect" href="https://backend.leadconnectorhq.com" crossorigin>
 <link rel="dns-prefetch" href="https://services.leadconnectorhq.com">
 <link rel="preload" href="https://link.msgsndr.com/js/form_embed.js" as="script" fetchpriority="high">
+<!-- /front-bumper needs a trailing slash for relative assets. Track only the final page. -->
+<script>
+if (!/\/$|\.html$/.test(location.pathname)) {
+  location.replace(location.pathname + '/' + location.search + location.hash);
+} else {
+  // Meta Pixel Code
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1424487996503427');
+  fbq('track', 'PageView');
+}
+</script>
 <script src="ghl-thanks.js" defer></script>
 <script src="form-ui.js" defer></script>
 <script src="https://link.msgsndr.com/js/form_embed.js" defer fetchpriority="high"></script>
@@ -360,6 +375,9 @@ h1,h2,h3{line-height:1.06;letter-spacing:-.025em;font-weight:700}
 <link rel="icon" type="image/png" href="media/favicon.png">
 </head>
 <body class="no-js">
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1424487996503427&amp;ev=PageView&amp;noscript=1"
+alt=""></noscript>
 <script>document.body.classList.remove('no-js')</script>
 
 <header class="topbar">
