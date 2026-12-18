@@ -25,3 +25,10 @@ Built 2026-12-16 from the client's message relayed by the user. Layout follows t
 - Client feedback 2026-12-17: replace the "Real cars. Finished tint." and gallery photos with Instagram ones. All three pages now use four posts from @tintlabmemorial, supplied by the user: `DWAgBSQEdaS` (finished tint), `DWAh-XikTdn` (Mercedes), `DWAgYzIEe2E` (GMC), `DWAh0uqkbRD` (film cutting). The website gallery photos and large review photos were removed.
 - trytintlab.com: install time (1.5 to 2 hours), Texas 25% VLT minimum on front side windows, photos. Logo from `tint-lab/assets`. Fonts match the Mango layout (Alata, Inter).
 - Hero line "Sides + rear windshield included. Lifetime warranty." removed at the user's request 2026-12-16; the hero checklist card already says it.
+
+## Booking and windshield add-on on the thank-you pages (2026-12-18)
+- Requested by the user: "Book Now" on the thank-you page, then "add windshield for just $99, usually $200", paid at the visit. The user chose to show these prices on the thank-you page.
+- Written as the **front** windshield, because the rear one is already in the $199 offer.
+- The user asked to publish it on 2026-12-18. $99 and the $200 regular price have not been confirmed by Tint Lab.
+- Tested end to end on a TEST sub-account calendar: booking, then "Yes, add it" saved the line in that same appointment. Not tested with a real booking on the three Tint Lab calendars.
+- Each page uses the location's existing $199 calendar as is; its GHL settings were not changed.
