@@ -558,3 +558,16 @@ h2 { font-size: clamp(38px, 4.2vw, 56px); line-height: 1.04; }
 /* Until the GHL form is supplied, the slot shows a placeholder. */
 .form-slot.form-pending { min-height: 430px; }
 .form-slot.form-pending::before { content: "GHL form goes here"; animation: none; }
+/* Crossed-out regular price beside the offer price. */
+h2 s.was { color: #8fa6b1; font-size: .6em; text-decoration-thickness: 2px; }
+.value-total dd s { color: var(--muted); }
+/* Bigger Google rating in the hero. */
+.google-rating { gap: 15px; }
+.google-rating .google-letter { font-size: 42px; }
+.google-rating b { font-size: 18px; }
+.google-rating .stars { font-size: 17px; }
+.google-rating .rating-count { font-size: 15px; }
+/* Regular price row: readable, not the small "Included" style. */
+.value-rows > .value-total dt { font-size: 13px; color: #c9dbe3; }
+.value-rows > div.value-total:not(.value-price) dd { font: 700 34px/1 var(--font-heading); color: #c9dbe3; }
+.value-rows .value-total s::after { height: 3px; }
