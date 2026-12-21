@@ -11,13 +11,15 @@ const offers = {
   'full-front-ppf-1799': '719-full-front-ppf-1799',
   'partial-front-ppf-999': '719-partial-front-ppf-999',
   'bumper-ppf-499': '719-bumper-ppf-499',
-  'ppf-highway-protection': '719-ppf-highway-protection-499'
+  'ppf-highway-protection': '719-ppf-highway-protection-499',
+  'cc-499': '719-ceramic-coating-499',
+  'ct-299': '719-ceramic-tint-299-v2'
 };
 
 // Recreate only this generated directory inside the current client collection.
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
-const privateFiles = /(?:^\.|\.(?:md|toml)$|^vercel\.json$)/i;
+const privateFiles = /(?:^\.|\.(?:md|toml)$|^vercel\.json$|^build\.mjs$|^ghl-form\.css$|^dist$)/i;
 async function copyPublic(source, destination) {
   await cp(source, destination, { recursive: true, filter: path => !privateFiles.test(path.split('/').pop()) });
 }

@@ -60,6 +60,14 @@
     {
       "src": "/ppf-highway-protection/(.*)",
       "dest": "https://719-auto-customs.netlify.app/ppf-highway-protection/$1"
+    },
+    {
+      "src": "/cc-499/(.*)",
+      "dest": "https://719-auto-customs.netlify.app/cc-499/$1"
+    },
+    {
+      "src": "/ct-299/(.*)",
+      "dest": "https://719-auto-customs.netlify.app/ct-299/$1"
     }
   ]
 }
