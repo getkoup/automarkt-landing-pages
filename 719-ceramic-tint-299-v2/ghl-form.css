@@ -1,0 +1,131 @@
+/* 719 Auto Customs: GHL form CSS */
+:root {
+  --a7-font: "Source Sans 3", "Inter", Arial, Helvetica, sans-serif;
+  --a7-text: #f4fafc;
+  --a7-muted: #b5cbd5;
+  --a7-card: #162a35;
+  --a7-field: #0d1a22;
+  --a7-border: #3b5866;
+  --a7-accent: #23bcec;
+}
+html, body {
+  margin: 0 !important;
+  background: var(--a7-card) !important;
+  -webkit-text-size-adjust: 100% !important;
+  text-size-adjust: 100% !important;
+}
+.hl-app, .hl_form-builder--main, .ghl-form-wrap, #_builder-form {
+  background: transparent !important;
+  color: var(--a7-text);
+  font-family: var(--a7-font) !important;
+}
+.hl_form-builder--main { padding: 0 !important; }
+.ghl-form-wrap, #_builder-form {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+#_builder-form .fields-container { margin: 0 !important; padding: 0 !important; gap: 0 !important; }
+#_builder-form .form-field-wrapper {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  flex-basis: 100% !important;
+  margin: 0 0 16px !important;
+  padding: 0 !important;
+}
+#_builder-form .form-builder--item { margin: 0 !important; padding: 0 !important; }
+
+/* Labels */
+#_builder-form label, #_builder-form .field-label {
+  color: var(--a7-text) !important;
+  font: 600 12px/1.6 var(--a7-font) !important;
+}
+#_builder-form .field-label { display: block !important; margin-bottom: 7px !important; }
+#_builder-form .field-label * { color: inherit !important; font: inherit !important; }
+
+/* Fields */
+html body #_builder-form .form-builder--item input[type]:is([type="text"], [type="email"], [type="tel"], [type="number"], [type="date"], [type="search"]),
+html body #_builder-form .form-builder--item textarea,
+html body #_builder-form .form-builder--item select {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 48px !important;
+  padding: 11px 14px !important;
+  background: var(--a7-field) !important;
+  color: var(--a7-text) !important;
+  border: 1px solid var(--a7-border) !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+  font: 400 16px/1.5 var(--a7-font) !important;
+  caret-color: var(--a7-accent);
+}
+#_builder-form input::placeholder, #_builder-form textarea::placeholder {
+  color: #8aa3af !important;
+  font: inherit !important;
+  opacity: 1 !important;
+}
+html body #_builder-form .form-builder--item :is(input, textarea, select):focus {
+  border-color: var(--a7-accent) !important;
+  outline: 0 !important;
+  box-shadow: 0 0 0 2px #23bcec59 !important;
+}
+html body #_builder-form .form-builder--item input[type]:-webkit-autofill {
+  -webkit-text-fill-color: var(--a7-text) !important;
+  -webkit-box-shadow: 0 0 0 1000px var(--a7-field) inset !important;
+}
+#_builder-form input[type="checkbox"], #_builder-form input[type="radio"] { accent-color: var(--a7-accent); }
+
+/* Phone country picker */
+#_builder-form .iti { width: 100% !important; }
+html body #_builder-form .form-builder--item .iti--allow-dropdown:not(.iti--separate-dial-code):not(.iti--show-selected-dial-code) input:is([type="tel"], [type="text"]) { padding-left: 54px !important; }
+html body #_builder-form .form-builder--item :is(.iti--separate-dial-code, .iti--show-selected-dial-code) input:is([type="tel"], [type="text"]) { padding-left: 104px !important; }
+#_builder-form .iti__selected-dial-code { color: var(--a7-text) !important; }
+#_builder-form .iti__arrow { border-top-color: var(--a7-accent) !important; }
+.iti__country-list, .iti__dropdown-content {
+  background: #13232c !important;
+  color: var(--a7-text) !important;
+  border-color: var(--a7-border) !important;
+}
+.iti__country.iti__highlight, .iti__country:hover { background: #12384a !important; }
+.iti__country-name { color: var(--a7-text) !important; }
+.iti__dial-code { color: var(--a7-muted) !important; }
+.iti__search-input { background: var(--a7-field) !important; color: var(--a7-text) !important; }
+
+/* Button */
+#_builder-form .form-builder--btn-submit { margin-top: 6px !important; }
+html body #_builder-form button[type="submit"] {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 52px !important;
+  padding: 14px 18px !important;
+  background: var(--a7-accent) !important;
+  color: #062a37 !important;
+  border: 1px solid var(--a7-accent) !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+  font: 700 14px/1.5 var(--a7-font) !important;
+  text-align: center !important;
+  white-space: normal !important;
+  cursor: pointer;
+}
+#_builder-form button[type="submit"] .button-text,
+#_builder-form button[type="submit"] .button-text * { margin: 0 !important; color: inherit !important; font: inherit !important; }
+html body #_builder-form button[type="submit"]:hover { background: #6fd8f5 !important; border-color: #6fd8f5 !important; }
+html body #_builder-form button[type="submit"]:focus-visible { outline: 2px solid #ffffff !important; outline-offset: -5px !important; }
+
+/* Errors, consent text, links */
+#_builder-form :is(.error, .error-message, .hl-error, [role="alert"]) { color: #ff8a7a !important; font-size: 12px !important; }
+#_builder-form .terms-and-conditions, #_builder-form .terms-and-conditions :is(p, span),
+#_builder-form .form-builder--description, #_builder-form .form-builder--description p {
+  color: var(--a7-muted) !important;
+  font: 400 11px/1.7 var(--a7-font) !important;
+}
+#_builder-form a { color: #8fe1f7 !important; }
