@@ -27,3 +27,6 @@ netlify deploy --prod --no-build --dir dist --site 6c4abe6c-41cf-4249-bfd0-9f84d
 
 ## /cc proxies (2026-12-16)
 `_redirects` proxies `/jersey-village/cc/*`, `/memorial/cc/*` and `/galleria/cc/*` to the separate `tint-lab-nano-ceramic-tint-199` project ($199 any size, any shade, Meta). No page in this folder changed.
+
+## /tint-299 proxies (2026-12-23)
+`_redirects` also proxies `/<location>/tint-299/*` to the same project ($299 with front windshield). No page in this folder changed.
