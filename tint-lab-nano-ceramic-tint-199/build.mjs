@@ -1,4 +1,4 @@
-// Assemble the two independent Tint Lab offers under the existing /<location>/cc/* proxy.
+// Assemble the Tint Lab offers served through the tintlab.getkoup.com proxy.
 import { cp, mkdir, rm, copyFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -22,7 +22,9 @@ for (const location of ['jersey-village', 'memorial', 'galleria']) {
   await packagePage(resolve(root, location), destination, files);
   const bookingPage = resolve(dirname(root), `tint-lab-${location}-cc-199`);
   await packagePage(bookingPage, resolve(destination, '199'), [...files, 'booking.js']);
+  // $299 offer with the front windshield: public path /<location>/tint-299/ (no booking flow).
+  await packagePage(resolve(dirname(root), `tint-lab-${location}-tint-299`), resolve(destination, 'tint-299'), files);
   redirects.push(`/${location}/199/api/addon  /.netlify/functions/addon  200!`);
 }
 await writeFile(resolve(output, '_redirects'), redirects.join('\n') + '\n');
-console.log(`Packaged both versions for all three Tint Lab locations in ${output}`);
+console.log(`Packaged all offers for all three Tint Lab locations in ${output}`);
