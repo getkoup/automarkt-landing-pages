@@ -25,7 +25,7 @@ node build.mjs
 netlify deploy --prod --no-build --dir dist --site 1de1c584-5596-453f-b15c-d321039b7555 --json
 ```
 
-`dist/` holds only `index.html`, `form-ui.js`, `ghl-thanks.js`, its images, fonts and font licenses. Notes and build tooling stay out of it.
+`dist/` holds only `index.html`, `page.css`, `review-variants.css`, `site.js`, `review-variants.js`, `ghl-thanks.js`, its images, fonts and font licenses. Notes and build tooling stay out of it.
 
 ## Local preview
 `python3 -m http.server 8817 --bind 127.0.0.1` from the repo root, then http://127.0.0.1:8817/mango-hand-car-wash-ppf-1299/

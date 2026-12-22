@@ -34,9 +34,10 @@
   window.addEventListener('message', event => {
     if (shown || event.origin !== 'https://api.leadconnectorhq.com' ||
         !Array.isArray(event.data)) return;
-    const frame = document.querySelector('iframe.ghl-form-frame');
-    if (!frame || frame.dataset.formId !== formId ||
-        event.source !== frame.contentWindow) return;
+    // The form is embedded twice (hero and lower card); accept either frame.
+    const frame = [...document.querySelectorAll('iframe.ghl-form-frame')]
+      .find(candidate => candidate.contentWindow === event.source);
+    if (!frame || frame.dataset.formId !== formId) return;
 
     const [action, storageKey, frameId, submittedLocationId, fingerprint] = event.data;
     if (action !== 'set-sticky-contacts' ||
