@@ -6,7 +6,7 @@ The existing `tintlab.getkoup.com` proxy serves these pages for `jersey-village`
 |---|---|---|---|
 | `/<location>/cc/` | `tint-lab-nano-ceramic-tint-199/<location>/` | Call and directions | Location-specific |
 | `/<location>/cc/199/` | `tint-lab-<location>-cc-199/` | Book Now and optional $99 front windshield | None |
-| `/<location>/tint-299/` | `tint-lab-<location>-tint-299/` | Call and directions | None |
+| `/<location>/tint-299/` | `tint-lab-<location>-tint-299/` | Call and directions | Location-specific |
 
 All versions use a local `thank-you.html` beside the landing page. Use the trailing slash for campaign URLs. The older site's shared `/thank-you` is separate.
 
