@@ -4,7 +4,7 @@ Built 2026-12-08 on branch `tm-cleansedrive-auto-detailing-199`. Hosted on Netli
 
 ## Brief
 - **Client:** TM Cleansedrive (TMCleansedrive LLC), mobile car detailing, Melbourne, FL. Owner-operated by Pier. No shop address: fully mobile.
-- **Contact:** (352) 696-4860 (call or text) · tmcleansedrive03@gmail.com · Mon–Sat 9 AM – 6 PM.
+- **Contact:** (321) 485-7443 (call or text) · tmcleansedrive03@gmail.com · Mon–Sat 9 AM – 6 PM.
 - **Website:** https://www.tmcleansedrive.com/ (Odoo site) · Instagram https://www.instagram.com/tmcleansedrive/
 - **Offer:** "First Detail $20 Off". The original brief (2026-12-08) also said "Packages Starting at $199"; the user removed the $199 line on 2026-12-09, so the page states only $20 off.
 - **Service area:** all of Brevard County: Melbourne, West Melbourne, Palm Bay, Viera, Rockledge, Cocoa, Merritt Island, Satellite Beach, Indialantic, Melbourne Beach, Indian Harbour Beach (11 cities).
@@ -13,7 +13,7 @@ Built 2026-12-08 on branch `tm-cleansedrive-auto-detailing-199`. Hosted on Netli
 - **CTA:** enquiry form in the hero and lower card (GHL form to come) + call/text.
 
 ## Packages and prices (added 2026-12-09 at the user's request)
-The page lists the client's published packages, copied word for word from `/pricing-plans-full-detail`, `/interior-detailing-prices` and `/pricing-plans-exterior` (fetched 2026-12-09). Full detail is the focus: Standard $225/$250/$275, Premium $290/$315/$340, Elite $399/$425/$450 (coupe-sedan / mid SUV / large SUV-truck). Interior-only (Standard $150/$175/$200, Premium $225/$250/$275) and exterior-only (Wash & Wax $90/$115/$130, Clay & Seal $200/$225/$250, Paint Enhancement $399/$450/$500) sit in two collapsed "View packages" cards. Left out on purpose: maintenance plans (existing clients only) and the $699 ceramic coating upsell. If the client changes prices on their site, this page must be updated by hand. Phone on the page is (352) 696-4860 (briefly (321) 389-0972 on 2026-12-09, reverted the same day at the user's request). Still unconfirmed: whether "first detail" means new customers only.
+The page lists the client's published packages, copied word for word from `/pricing-plans-full-detail`, `/interior-detailing-prices` and `/pricing-plans-exterior` (fetched 2026-12-09). Full detail is the focus: Standard $225/$250/$275, Premium $290/$315/$340, Elite $399/$425/$450 (coupe-sedan / mid SUV / large SUV-truck). Interior-only (Standard $150/$175/$200, Premium $225/$250/$275) and exterior-only (Wash & Wax $90/$115/$130, Clay & Seal $200/$225/$250, Paint Enhancement $399/$450/$500) sit in two collapsed "View packages" cards. Left out on purpose: maintenance plans (existing clients only) and the $699 ceramic coating upsell. If the client changes prices on their site, this page must be updated by hand. Phone on the page is (321) 485-7443, changed from (352) 696-4860 on 2026-12-23 at the user's request (it was also briefly (321) 389-0972 on 2026-12-09, reverted the same day). Still unconfirmed: whether "first detail" means new customers only.
 
 ## Structure
 Copied from `aa-quality-auto-spa-tint-299/auto-detailing` (itself the Black Sheep auto-detailing layout) section by section: offer ribbon, header, photo hero with offer badge + form card, trust strip, services (4 cards), process (4 steps), explainer split, gallery (5), why choose (6), reviews carousel, lower quote card, FAQ, location card, footer. Changes for this client:
