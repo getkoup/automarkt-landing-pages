@@ -9,8 +9,8 @@
 - CTA: GHL form "PPF (Meta) - 1299" (`JVf4YIQ8z0ZBsPf6LWIi`) in the hero card, plus call links throughout. Successful submissions open a thank-you modal on this page (no redirect; Meta traffic). Details in `tracking.md`.
 
 ## Structure
-- Same section order and design system as `dapper-pros-ppf-499` (itself from `719-bumper-ppf-499`): sticky top bar, glass hero with big price + quote card, proof strip, 4-panel coverage cards, dark "why here" section, offer spotlight, CTA bar, why-film cards with photo banner, review marquee, 4-step process, second CTA bar, FAQ, final CTA, footer, mobile sticky CTA.
-- Restyled in Mango's brand: orange `#ff7f00` / `#ff9c38`, ink `#111111` / `#1c1c1a`, Alata headings + Inter body (local font files), original Mango logo. Dark glass top bar because the logo is designed for dark backgrounds.
+- Rebuilt 2026-12-22 (user request) on the `mango-hand-car-wash-ceramic-coating-399-meta` layout: photo hero with price, checklist and form card; trust strip; numbered included list; benefits; price breakdown; why Mango; shop photos; review carousel; second form card; FAQ; footer. Files are copied into this folder, nothing is shared.
+- Services, as worded by the user: front bumper, front hood, both front-side fenders, side mirror caps. Together $2,000; package $1,299 ($701 saved). No per-service prices were supplied, so rows say "Included".
 
 ## Copy sources
 - Wording rule (user, 2026-11-25): never write bare "PPF" in page copy; write "Paint Protection Film (PPF)". The URL `/1299-ppf/` and the GHL form name are unchanged.
@@ -23,7 +23,6 @@
 - Tracking: none supplied for this page (see `tracking.md`).
 
 ## Photos
-- All page photos except reviews are frames from the Mango ad video, cropped to the band below the caption text (y 1160–1920 of the 1080×1920 frame) so no burned-in text shows, saved as 1080×760 WebP:
-  `ppf-hero` (2.5 s, grey Toyota front with film), `ppf-install` (24 s, installer on Durango hood), `hood-film` (5 s, wet hood), `fender-film` (28 s, Durango fender), `step-prep` (1 s), `step-film` (13 s), `step-squeegee` (17 s), `step-finish` (26.5 s), `trim-headlight` (11.5 s, spare).
+- Changed 2026-12-22 (user request: full-car images). The close-up frames from the ad video were removed. All are real Mango shop photos, from originals kept in the `tint-199` and `ceramic-coating-399` `qa` folders: `hero-tundra` (IMG_7967), `front-suburban` (7AE4472D), `banner-ferrari` (DJI_0150), `gallery-ferrari` (DJI_0015), `gallery-jeep` (DJI_0066), `gallery-bmw` (IMG_3289), `gallery-lincoln` (DJI_0086). They are not known to show PPF work, so the page says services may vary. License plates on the Tundra and Lincoln are blurred.
 - Review photos and the 6 Google review excerpts are copied unchanged from `mango-hand-car-wash-ceramic-coating-399/assets` (provenance in that folder's research). They describe other Mango services; a note under the marquee says so.
 - Logo and fonts copied from the same folder.

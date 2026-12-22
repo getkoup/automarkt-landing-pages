@@ -2,6 +2,9 @@
 
 - **No tracking installed.** No Google Ads, GTM, GA, Meta pixel or conversion events. The other Mango pages use `AW-17824235340` (+ `GTM-NWR5JN89` on the shared thank-you page); it was not copied here because the user hasn't supplied tracking for this page. The source ad is a Meta ad, so a Meta pixel may be wanted.
 
+## Layout change 2026-12-22 (overrides older embed notes below)
+- The same form is now embedded twice: hero `#claim` card (eager) and lower `#lower-quote` card (lazy, ID suffix `-lower`). `site.js` replaces `form-ui.js` for ready state and frame height; `ghl-thanks.js` accepts success from either frame and still opens the on-page modal. Checked locally with a simulated success message, not a real lead.
+
 ## GHL form (supplied by the user 2026-11-25)
 - Form "PPF (Meta) - 1299", ID `JVf4YIQ8z0ZBsPf6LWIi`, Mango GHL location `todSFcSuIugBi4Ef9kmv` (read from the published form; same location as the other Mango pages).
 - Published fields: Full Name *, Phone *, Car Details * (placeholder "Enter your vehicle year/model/make"). The button reads **Get My $1,299 Offer** (seen live 2026-11-25). The Custom CSS from `ghl-form.css` is already live on the form.
