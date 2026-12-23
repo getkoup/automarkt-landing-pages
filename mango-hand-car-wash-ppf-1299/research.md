@@ -11,6 +11,7 @@
 ## Structure
 - Rebuilt 2026-12-22 (user request) on the `mango-hand-car-wash-ceramic-coating-399-meta` layout: photo hero with price, checklist and form card; trust strip; numbered included list; benefits; price breakdown; why Mango; shop photos; review carousel; second form card; FAQ; footer. Files are copied into this folder, nothing is shared.
 - Services, as worded by the user: front bumper, front hood, both front-side fenders, side mirror caps. Together $2,000; package $1,299 ($701 saved). No per-service prices were supplied, so rows say "Included".
+- Headlights added 2026-12-23 (user request). The $2,000 total and $1,299 price are unchanged. The Meta ad copy does not mention headlights.
 
 ## Copy sources
 - Wording rule (user, 2026-11-25): never write bare "PPF" in page copy; write "Paint Protection Film (PPF)". The URL `/1299-ppf/` and the GHL form name are unchanged.
