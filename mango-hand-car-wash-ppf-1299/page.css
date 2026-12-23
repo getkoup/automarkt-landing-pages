@@ -539,35 +539,3 @@ address { font-style: normal; line-height: 1.7; }
 @media (max-width: 760px) { .value-rows .value-price dd { font-size: clamp(44px, 14vw, 60px); } }
 
 @media (max-width: 370px) { .daylight-copy .special-offer > strong { font-size: 62px; } .daylight-copy .special-offer > span { letter-spacing: .1em; } }
-
-/* Thank-you modal: opens on this page after a successful GHL submission (Meta traffic stays here). */
-html:has(.ty-modal[open]){overflow:hidden}
-.ty-modal{position:fixed;inset:0;margin:auto;width:min(460px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:auto;padding:0;border:1px solid #ffffff29;border-radius:24px;background:linear-gradient(160deg,#211a12 0%,#111111 60%);color:#f7f5f1;box-shadow:0 30px 80px rgba(0,0,0,.55);font-family:var(--font-body)}
-.ty-modal::backdrop{background:rgba(8,8,7,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-.ty-modal[open]{animation:ty-in .35s cubic-bezier(.2,.8,.2,1)}
-.ty-modal[open]::backdrop{animation:ty-fade .35s ease}
-@keyframes ty-in{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
-@keyframes ty-fade{from{opacity:0}to{opacity:1}}
-.ty-inner{position:relative;padding:34px 28px 28px;text-align:center}
-.ty-close{position:absolute;top:12px;right:12px;width:40px;height:40px;display:grid;place-items:center;border:0;border-radius:50%;background:#ffffff12;color:#f7f5f1;cursor:pointer;transition:background .2s}
-.ty-close:hover{background:#ffffff1c}
-.ty-close svg{width:18px;height:18px}
-.ty-check{width:64px;height:64px;margin:0 auto 18px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(180deg,#ff9c38,var(--orange));box-shadow:0 12px 30px rgba(255,127,0,.4)}
-.ty-check svg{width:30px;height:30px;stroke:#111111;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:30;stroke-dashoffset:30}
-.ty-modal[open] .ty-check svg{animation:ty-draw .5s .25s ease forwards}
-@keyframes ty-draw{to{stroke-dashoffset:0}}
-.ty-kicker{display:block;margin-bottom:8px;color:#ffe2bf;font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
-.ty-modal h2:focus{outline:none}
-.ty-modal h2{font-family:var(--font-heading);font-size:clamp(1.6rem,6vw,2rem);font-weight:400;line-height:1.15;color:#fff;margin-bottom:10px}
-.ty-lead{color:#c4c0b8;font-size:.97rem;line-height:1.6;margin-bottom:20px}
-.ty-offer{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 18px;margin-bottom:20px;border:1px solid #ffffff29;border-radius:18px;background:#ffffff12;text-align:left}
-.ty-offer small{display:block;color:#c4c0b8;font-size:.78rem;line-height:1.45}
-.ty-offer strong{display:block;color:#fff;font-size:.95rem;font-weight:600}
-.ty-price{flex:none;font-family:var(--font-heading);font-size:1.7rem;color:#ff9c38;line-height:1}
-.ty-actions{display:grid;gap:10px}
-.ty-actions .button{width:100%;min-height:52px}
-.ty-actions .ty-alt{display:inline-flex;align-items:center;justify-content:center;min-height:46px;border-radius:999px;border:1px solid #ffffff29;color:#f7f5f1;font-size:.9rem;font-weight:600;text-decoration:none;transition:background .2s}
-.ty-actions .ty-alt:hover{background:#ffffff12}
-.ty-note{margin-top:16px;color:#c4c0b8;font-size:.8rem;line-height:1.5}
-@media(max-width:380px){.ty-inner{padding:30px 18px 22px}.ty-offer{padding:12px 14px}}
-@media(prefers-reduced-motion:reduce){.ty-check svg{stroke-dashoffset:0}}

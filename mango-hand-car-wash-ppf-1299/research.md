@@ -6,7 +6,7 @@
 - **Offer source:** the user-supplied Meta ad `T2_MAN_AD_63.mp4` (32 s, 1080×1920, ends on the Mango logo). On-screen box: "FULL FRONT END PPF ~~$2000~~ $1299". Voice-over transcript:
   > Your paint looks its best right now. Keep it that way for just $1,299. Rocks, gravel, and road debris hit your bumper and hood first, leaving chips and scratches that are expensive to repair. Our full front-end PPF package covers your front bumper, hood, fenders, and mirrors with a clear, durable film that takes those hits so your paint doesn't. Your original finish stays clean and glossy underneath. Right now, the full front-end package is only $1,299. Tap the link and fill out the form.
 - The page shows **$1,299, regularly $2,000**, covering **front bumper, hood, front fenders and side mirrors**, exactly as the ad says.
-- CTA: GHL form "PPF (Meta) - 1299" (`JVf4YIQ8z0ZBsPf6LWIi`) in the hero card, plus call links throughout. Successful submissions open a thank-you modal on this page (no redirect; Meta traffic). Details in `tracking.md`.
+- CTA: GHL form "PPF (Meta) - 1299" (`JVf4YIQ8z0ZBsPf6LWIi`) in the hero card, plus call links throughout. Successful submissions go to the shared mango.getkoup.com/thank-you. Details in `tracking.md`.
 
 ## Structure
 - Rebuilt 2026-12-22 (user request) on the `mango-hand-car-wash-ceramic-coating-399-meta` layout: photo hero with price, checklist and form card; trust strip; numbered included list; benefits; price breakdown; why Mango; shop photos; review carousel; second form card; FAQ; footer. Files are copied into this folder, nothing is shared.

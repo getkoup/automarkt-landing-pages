@@ -31,7 +31,7 @@ netlify deploy --prod --no-build --dir dist --site 1de1c584-5596-453f-b15c-d3210
 `python3 -m http.server 8817 --bind 127.0.0.1` from the repo root, then http://127.0.0.1:8817/mango-hand-car-wash-ppf-1299/
 
 ## Forms and confirmation
-- GHL form `JVf4YIQ8z0ZBsPf6LWIi` in the hero card. Successful submissions open the on-page thank-you modal; nothing redirects, so this page does not depend on the $99 project's thank-you page.
+- GHL form `JVf4YIQ8z0ZBsPf6LWIi` in the hero card. Since 2026-12-23 successful submissions go to the shared https://mango.getkoup.com/thank-you, served by the $99 project.
 - The only change to the $99 project is the `/1299-ppf/*` proxy rule in its `netlify.toml` (its pages are untouched). Redeploy it from merged `main` after the rule lands.
 
 ## Go-live (2026-11-25)
