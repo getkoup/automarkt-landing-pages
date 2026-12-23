@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Thank You | Mango Hand Car Wash · Houston</title>
-  <meta name="description" content="Thanks for requesting Mango’s $99 interior and exterior detail. Our Houston team will be in touch to confirm the details.">
+  <meta name="description" content="We got your request. Someone from the Mango Hand Car Wash team in Houston will reach back to you.">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#111111">
   <!-- Google tag (gtag.js) -->
@@ -26,7 +26,7 @@
   <link rel="stylesheet" href="assets/alata.css">
   <link rel="stylesheet" href="assets/inter.css">
   <link rel="stylesheet" href="page.css">
-  <link rel="stylesheet" href="thank-you.css">
+  <link rel="stylesheet" href="thank-you.css?v=2026122303">
 </head>
 <body class="thank-you-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,43 +34,16 @@
     <a class="brand" href="index.html" aria-label="Mango Hand Car Wash home"><img src="assets/logo.png" alt="Mango Hand Car Wash" width="700" height="401"></a>
     <a class="header-call" href="tel:+13463472866"><span><small>CALL MANGO HAND CAR WASH</small>(346) 347-2866</span></a>
   </div></header>
-  <main class="thank-you-main" id="main">
-    <img class="thank-you-backdrop" src="assets/hero.webp" width="1280" height="853" alt="">
-    <div class="container thank-you-grid">
-      <section class="thank-you-copy" aria-labelledby="thanks-title">
-        <div class="thank-you-check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></div>
-        <div class="eyebrow">REQUEST RECEIVED · MANGO HAND CAR WASH</div>
-        <h1 id="thanks-title">Thank you.<br><span>We’ll reach out to you soon.</span></h1>
-        <p>Your request has been sent. The Mango team will be in touch to confirm your vehicle, answer your questions and arrange your $99 interior + exterior detail.</p>
-        <div class="thank-you-actions"><a class="button call-button" href="tel:+13463472866"><span class="call-number">Call (346) 347-2866</span><span class="call-arrow" aria-hidden="true">↗</span></a><a class="text-link" href="index.html">Back to Mango <span aria-hidden="true">↗</span></a></div>
-      </section>
-      <aside class="thank-you-card" aria-labelledby="next-title">
-        <div class="eyebrow">YOUR NEXT FRESH START</div>
-        <div class="thank-you-price"><strong><span>$</span>99</strong><b>INTERIOR + EXTERIOR DETAIL<br>Hyper Ceramic Wax included</b></div>
-        <h2 id="next-title">What happens next?</h2>
-        <ol class="thank-you-steps"><li><div><strong>We’ll get in touch.</strong>Keep an eye on your phone for the Mango team.</div></li><li><div><strong>Let’s confirm the details.</strong>We’ll discuss your vehicle, availability and any extra care it needs.</div></li><li><div><strong>Then, it’s time to shine.</strong>Your visit is confirmed once you’ve spoken with the team.</div></li></ol>
-        <address class="thank-you-address">6166 Westheimer Rd · Houston, TX 77057<br><a href="https://share.google/3DIqCQqzxVgTvKx6Z" target="_blank" rel="noopener noreferrer">Get directions ↗</a></address>
-      </aside>
+  <main class="thanks container" id="main">
+    <div class="thanks-content">
+      <div class="thanks-check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></div>
+      <div class="eyebrow">MANGO HAND CAR WASH · REQUEST RECEIVED</div>
+      <h1>Thank you.<br><span>We got your request.</span></h1>
+      <p>Someone from our team will reach back to you.</p>
+      <a class="button call-button" href="tel:+13463472866"><span class="call-number">Call (346) 347-2866</span><span class="call-arrow" aria-hidden="true">↗</span></a>
+      <address>6166 Westheimer Rd<br>Houston, TX 77057<br><a href="https://share.google/3DIqCQqzxVgTvKx6Z" target="_blank" rel="noopener noreferrer">Get directions ↗</a></address>
     </div>
-    <script>
-      // Shared thank-you page for / ($99), /tint-199/ and /ceramic-coating-399/.
-      // Those pages set this key just before redirecting here; without it the $99 wording stays.
-      (() => {
-        const offers = {
-          'tint-199': { service: '$199 Nano Ceramic Tint', price: '199', label: 'NANO CERAMIC TINT<br>Side windows + rear windshield', back: 'tint-199/' },
-          'ceramic-coating-399': { service: '$399 Ceramic Coating', price: '399', label: 'CERAMIC COATING<br>Houston, TX', back: 'ceramic-coating-399/' },
-        };
-        let key = null;
-        try { key = sessionStorage.getItem('mango-thank-you-offer'); } catch {}
-        const offer = offers[key];
-        if (!offer) return;
-        document.querySelector('.thank-you-copy p').textContent = `Your request has been sent. The Mango team will be in touch to confirm your vehicle, answer your questions and arrange your ${offer.service}.`;
-        const back = document.querySelector('.thank-you-actions .text-link');
-        back.setAttribute('href', offer.back);
-        back.firstChild.textContent = 'Back to the offer ';
-        document.querySelector('.thank-you-price').innerHTML = `<strong><span>$</span>${offer.price}</strong><b>${offer.label}</b>`;
-      })();
-    </script>
+    <!-- Shared by every Mango form page: no price, no offer name, no back link (user rule). -->
   </main>
   <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 Mango Hand Car Wash. All rights reserved.</span><span>HOUSTON, TEXAS · ALL HAND. ALL MANGO.</span></div></footer>
   <!-- Google Tag Manager (noscript) -->

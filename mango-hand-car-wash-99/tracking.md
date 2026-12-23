@@ -65,4 +65,5 @@ A stable-card IntersectionObserver switches the lower iframe to eager loading 60
 ## Shared thank-you page (2026-11-21)
 - `thank-you.html` (https://mango.getkoup.com/thank-you) is also the thank-you page for `/tint-199/` and `/ceramic-coating-399/`, at the user's request. Its Ads/GTM tags therefore fire for those leads too.
 - Those pages set `sessionStorage['mango-thank-you-offer']` to `tint-199` or `ceramic-coating-399` before redirecting. An inline script at the end of `<main>` then swaps the request line, the price card and the "Back to the offer" link. With no key it shows the $99 wording, unchanged.
+- **2026-12-23 (user request):** `/1299-ppf/` also redirects here. The page now shows one message for every offer ("We got your request. Someone from our team will reach back to you.") with no price, offer name or back link. The offer-swapping script described above was removed; the key other pages still set is ignored.
 - This page's own `ghl-thanks.js` clears the key before redirecting, so a $99 lead always sees the $99 wording.
