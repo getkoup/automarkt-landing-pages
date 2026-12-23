@@ -529,7 +529,7 @@ address { font-style: normal; line-height: 1.7; }
 .car-banner img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: 50% 60%; }
 @media (max-width: 760px) { .car-banner { margin-bottom: 12px; } .car-banner img { aspect-ratio: 16 / 9; } }
 
-/* Price breakdown: the four services share one $2,000 total, so rows say "Included" instead of a price. */
+/* Price breakdown: the five services share one $2,000 total, so rows say "Included" instead of a price. */
 .value-rows .value-included { color: #ffbd7d; font-family: var(--font-body); font-size: 13px; font-weight: 600; }
 .value-rows .value-saving { padding-top: 0; border-bottom: 0; }
 .value-rows .value-saving dt { color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
