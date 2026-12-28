@@ -12,16 +12,13 @@
   <link rel="icon" href="assets/logo.png" type="image/png">
   <link rel="preload" href="assets/alata-0.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/inter-0.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/alata.css?v=2026122302">
-  <link rel="stylesheet" href="assets/inter.css?v=2026122302">
-  <link rel="stylesheet" href="page.css?v=2026122302">
-  <link rel="stylesheet" href="review-variants.css?v=2026122302">
-  <link rel="preconnect" href="https://api.leadconnectorhq.com">
-  <link rel="preconnect" href="https://link.msgsndr.com">
-  <script src="ghl-thanks.js?v=2026122302" defer></script>
-  <script src="site.js?v=2026122302" defer></script>
-  <script src="https://link.msgsndr.com/js/form_embed.js" defer></script>
-  <script src="review-variants.js?v=2026122302" defer></script>
+  <link rel="stylesheet" href="assets/alata.css?v=2026122901">
+  <link rel="stylesheet" href="assets/inter.css?v=2026122901">
+  <link rel="stylesheet" href="page.css?v=2026122901">
+  <link rel="stylesheet" href="review-variants.css?v=2026122901">
+  <script src="lead-form.js?v=2026122901" defer></script>
+  <script src="site.js?v=2026122901" defer></script>
+  <script src="review-variants.js?v=2026122901" defer></script>
 </head>
 <body id="top" class="mango-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -66,22 +63,20 @@
           <div class="card-topline"><span>YOUR HOUSTON PAINT PROTECTION SHOP</span><span class="offer-pill">$1,299 · FULL FRONT</span></div>
           <h2 id="hero-quote-title">Get scheduled.</h2>
           <p>Tell us what you drive. The Mango team will give you a call to schedule you in.</p>
-          <!-- Mango "PPF (Meta) - 1299" GHL form, inline. Pre-wrapped so form_embed.js does not reload it. -->
-          <div id="hero-form-slot" class="form-slot">
-            <div id="inline-JVf4YIQ8z0ZBsPf6LWIi-div"><div id="inline-JVf4YIQ8z0ZBsPf6LWIi-wrapper" class="ep-wrapper" style="border-radius:4px"><iframe
-              class="ghl-form-frame"
-              src="https://api.leadconnectorhq.com/widget/form/JVf4YIQ8z0ZBsPf6LWIi"
-              style="display:block;width:100%;height:376px;border:none;border-radius:4px"
-              id="inline-JVf4YIQ8z0ZBsPf6LWIi" height="376" loading="eager"
-              data-layout="{'id':'INLINE'}"
-              data-trigger-type="alwaysShow" data-trigger-value=""
-              data-activation-type="alwaysActivated" data-activation-value=""
-              data-deactivation-type="neverDeactivate" data-deactivation-value=""
-              data-form-name="PPF (Meta) - 1299"
-              data-height="376"
-              data-layout-iframe-id="inline-JVf4YIQ8z0ZBsPf6LWIi"
-              data-form-id="JVf4YIQ8z0ZBsPf6LWIi"
-              title="Mango Hand Car Wash: $1,299 full front end Paint Protection Film (PPF) form"></iframe></div></div>
+          <!-- Our own form. 2023+ goes to GHL, older vehicles are saved with us only (netlify/functions/lead.mjs). -->
+          <form class="lead-form" novalidate>
+            <div class="lead-field"><label for="hero-name">Full name</label><input id="hero-name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="Your full name" required></div>
+            <div class="lead-field"><label for="hero-phone">Phone</label><input id="hero-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="40" placeholder="(713) 555-0123" required></div>
+            <div class="lead-field lead-year"><label for="hero-year">Year</label><select id="hero-year" name="year" required><option value="">Select</option></select></div>
+            <div class="lead-field lead-car"><label for="hero-car">Make and model</label><input id="hero-car" name="car" type="text" autocomplete="off" maxlength="100" placeholder="Toyota Tundra" required></div>
+            <div class="lead-extra" aria-hidden="true"><label for="hero-website">Leave this empty</label><input id="hero-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+            <button class="lead-submit" type="submit" data-label="Get My $1,299 Offer">Get My $1,299 Offer</button>
+            <p class="lead-status" role="alert"></p>
+          </form>
+          <div class="lead-done" tabindex="-1" hidden>
+            <strong>Thanks, we have your details.</strong>
+            <p>The $1,299 price is for 2023 and newer vehicles. Call Mango to ask about Paint Protection Film (PPF) for your vehicle.</p>
+            <a class="lead-submit" href="tel:+13463472866">Call (346) 347-2866</a>
           </div>
           <a class="card-location" href="https://www.google.com/maps/dir/?api=1&amp;destination=6166+Westheimer+Rd+Houston+TX+77057" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>6166 Westheimer Rd · Houston, TX</span><span aria-hidden="true">↗</span></a>
         </aside>
@@ -269,22 +264,20 @@
             <div class="card-topline"><span>PAINT PROTECTION · HOUSTON</span><span class="offer-pill">$1,299 · FULL FRONT</span></div>
             <h3 id="second-offer-title">Get scheduled.</h3>
             <p>Tell us what you drive. The Mango team will give you a call to schedule you in.</p>
-            <!-- Second instance of the same form; unique iframe ID for native resizing. -->
-            <div id="lower-form-slot" class="form-slot">
-              <div id="inline-JVf4YIQ8z0ZBsPf6LWIi-lower-div"><div id="inline-JVf4YIQ8z0ZBsPf6LWIi-lower-wrapper" class="ep-wrapper" style="border-radius:4px"><iframe
-              class="ghl-form-frame"
-              src="https://api.leadconnectorhq.com/widget/form/JVf4YIQ8z0ZBsPf6LWIi"
-              style="display:block;width:100%;height:376px;border:none;border-radius:4px"
-              id="inline-JVf4YIQ8z0ZBsPf6LWIi-lower" height="376" loading="lazy"
-              data-layout="{'id':'INLINE'}"
-              data-trigger-type="alwaysShow" data-trigger-value=""
-              data-activation-type="alwaysActivated" data-activation-value=""
-              data-deactivation-type="neverDeactivate" data-deactivation-value=""
-              data-form-name="PPF (Meta) - 1299"
-              data-height="376"
-              data-layout-iframe-id="inline-JVf4YIQ8z0ZBsPf6LWIi-lower"
-              data-form-id="JVf4YIQ8z0ZBsPf6LWIi"
-              title="Mango Hand Car Wash: $1,299 full front end Paint Protection Film (PPF) form"></iframe></div></div>
+            <!-- Same form again, for people who scrolled. -->
+            <form class="lead-form" novalidate>
+              <div class="lead-field"><label for="lower-name">Full name</label><input id="lower-name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="Your full name" required></div>
+              <div class="lead-field"><label for="lower-phone">Phone</label><input id="lower-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="40" placeholder="(713) 555-0123" required></div>
+              <div class="lead-field lead-year"><label for="lower-year">Year</label><select id="lower-year" name="year" required><option value="">Select</option></select></div>
+              <div class="lead-field lead-car"><label for="lower-car">Make and model</label><input id="lower-car" name="car" type="text" autocomplete="off" maxlength="100" placeholder="Toyota Tundra" required></div>
+              <div class="lead-extra" aria-hidden="true"><label for="lower-website">Leave this empty</label><input id="lower-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+              <button class="lead-submit" type="submit" data-label="Get My $1,299 Offer">Get My $1,299 Offer</button>
+              <p class="lead-status" role="alert"></p>
+            </form>
+            <div class="lead-done" tabindex="-1" hidden>
+              <strong>Thanks, we have your details.</strong>
+              <p>The $1,299 price is for 2023 and newer vehicles. Call Mango to ask about Paint Protection Film (PPF) for your vehicle.</p>
+              <a class="lead-submit" href="tel:+13463472866">Call (346) 347-2866</a>
             </div>
             <a class="card-location" href="https://www.google.com/maps/dir/?api=1&amp;destination=6166+Westheimer+Rd+Houston+TX+77057" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>6166 Westheimer Rd · Houston, TX</span><span aria-hidden="true">↗</span></a>
           </aside>
@@ -317,5 +310,10 @@
     <div class="container footer-bottom"><span>Mango Hand Car Wash · Houston, TX</span><span>$1,299 Full Front End Paint Protection Film (PPF)</span></div>
   </footer>
 
+  <!-- Never shown or submitted by visitors. Netlify reads it at deploy to create the list where
+       lead.mjs saves leads that do not go to GHL. -->
+  <form name="ppf-1299-saved-leads" method="post" data-netlify="true" hidden>
+    <input name="reason"><input name="name"><input name="phone"><input name="year"><input name="vehicle"><textarea name="ad"></textarea>
+  </form>
 </body>
 </html>

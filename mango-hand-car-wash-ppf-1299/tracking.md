@@ -2,6 +2,16 @@
 
 - **No tracking installed.** No Google Ads, GTM, GA, Meta pixel or conversion events. The other Mango pages use `AW-17824235340` (+ `GTM-NWR5JN89` on the shared thank-you page); it was not copied here because the user hasn't supplied tracking for this page. The source ad is a Meta ad, so a Meta pixel may be wanted.
 
+## Own form with a year rule (2026-12-29; overrides the GHL embed notes below)
+User rule: 2023 and newer go to GHL; anything older is kept with us and never sent to GHL.
+
+- Both GHL iframes are replaced by our own form (`lead-form.js`): full name, phone, year, make and model. It posts to `/1299-ppf/api/lead`, the Netlify function `netlify/functions/lead.mjs`. The cutoff is `MIN_YEAR` there; the message in `index.html` (twice) also says 2023.
+- **2023+**: contact created or updated in GHL location `todSFcSuIugBi4Ef9kmv` with source `PPF (Meta) - 1299` and Car Details (`0r1JpR1sTyShhunYqUOy`) as "2024 Nissan Murano". Tags `ppf`, `$1299`, `website` (seen on a normal form lead) and `1299 website ppf` are added without removing existing tags. A note holds the car and the ad's UTM values, fbclid and gclid. Then the visitor goes to the shared thank-you page.
+- **Older**: saved only in Netlify Forms, list `ppf-1299-saved-leads`. The visitor stays on the page and sees that the price is for 2023 and newer, with a call button. They never reach the thank-you page, so its Google tags do not count them.
+- **GHL fails**: the lead is saved in the same list with the reason "ADD TO GHL BY HAND". Entries that fill the hidden spam field are saved there too.
+- Differences from the GHL form: no GHL form submission is recorded, so workflows that start on "Form submitted" do not run, GHL's own attribution panel stays empty (use the note), and there is no GHL CAPTCHA.
+- A repeat lead who already has the `1299 website ppf` tag does not start a "tag added" workflow again.
+
 ## Layout change 2026-12-22 (overrides older embed notes below)
 - The same form is now embedded twice: hero `#claim` card (eager) and lower `#lower-quote` card (lazy, ID suffix `-lower`). `site.js` replaces `form-ui.js` for ready state and frame height; `ghl-thanks.js` accepts success from either frame. Checked locally with a simulated success message, not a real lead.
 
