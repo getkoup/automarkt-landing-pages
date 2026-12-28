@@ -293,28 +293,43 @@ address { font-style: normal; line-height: 1.7; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
 
-/* GHL form ("PPF (Meta) - 1299"). form_embed.js loads deferred (after these pre-wrapped
-   frames exist) so GHL's iframe-resizer sizes each frame to the whole form: no inner scroll.
-   Frames show early and become clickable once GHL posts iframeLoaded (site.js). */
-.form-slot { position: relative; min-width: 0; min-height: 369px; margin-top: 22px; }
-.form-slot::before { content: "Loading your quote form…"; position: absolute; inset: 0; display: grid; place-items: center; border: 1px dashed #474740; border-radius: 4px; color: #bfbfb7; font-size: 12px; letter-spacing: .04em; animation: form-loading 1.4s ease-in-out infinite; }
-@keyframes form-loading { 50% { opacity: .45; } }
-.ep-wrapper { position: relative; }
-.ghl-form-frame { display: block; width: 100%; border: 0; background: transparent; position: relative !important; left: auto !important; opacity: 1 !important; visibility: visible !important; pointer-events: none; }
-.ghl-form-frame.is-ready { pointer-events: auto !important; }
+/* Our own lead form (lead-form.js), inside the dark form cards. */
 .daylight-card, .quote-actions { scroll-margin-top: 96px; }
-.form-slot:has(.is-ready)::before { content: none; }
-@media (prefers-reduced-motion: reduce) { .form-slot::before { animation: none; } }
+.lead-form { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 14px 12px; margin-top: 22px; }
+.lead-form[hidden], .lead-done[hidden] { display: none; }
+.lead-field { grid-column: 1 / -1; min-width: 0; }
+.lead-year { grid-column: 1; }
+.lead-car { grid-column: 2; }
+.lead-field label { display: block; margin-bottom: 6px; color: #ffe2bf; font-size: 12px; font-weight: 600; letter-spacing: .06em; line-height: 1.5; text-transform: uppercase; }
+.lead-field input, .lead-field select { width: 100%; height: 50px; margin: 0; padding: 0 14px; border: 1px solid #ffffff2e; border-radius: 12px; background-color: #2b2b29; color: #fff; font: 500 16px/1.2 var(--font-body); color-scheme: dark; }
+.lead-field select { appearance: none; padding-right: 32px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23ffb066' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m1 1 5 5 5-5'/%3E%3C/svg%3E"); background-position: right 13px center; background-repeat: no-repeat; }
+.lead-field input::placeholder { color: #a5a29b; opacity: 1; }
+.lead-field input:focus-visible, .lead-field select:focus-visible { outline: 2px solid var(--orange); outline-offset: 1px; border-color: var(--orange); }
+.lead-field [aria-invalid="true"] { border-color: #ff8f80; }
+.lead-extra { position: absolute; left: -9999px; }
+.lead-submit { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; width: 100%; min-height: 54px; padding: 12px 18px; border: 0; border-radius: 999px; background: linear-gradient(180deg, #ff9c38, var(--orange)); color: #111; font: 800 16px/1.2 var(--font-body); text-decoration: none; cursor: pointer; }
+.lead-submit:hover { filter: brightness(1.07); }
+.lead-submit:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.lead-submit:disabled { opacity: .65; cursor: progress; }
+.lead-status { grid-column: 1 / -1; margin: 0; color: #ffb4a8; font-size: 13px; line-height: 1.5; }
+.lead-status:empty { display: none; }
+.lead-status a { color: #fff; font-weight: 700; white-space: nowrap; }
+.lead-done { margin-top: 22px; padding: 20px; border: 1px solid #ffffff2e; border-radius: 12px; background: #262624; outline: none; }
+.lead-done strong { display: block; font-size: 18px; line-height: 1.3; }
+.lead-done p { margin: 8px 0 18px; color: #d6d4cd; font-size: 14px; line-height: 1.6; }
+
+/* Older vehicle: the message replaces the "we will call you" heading and text. */
+.form-card:has(.lead-done:not([hidden])) > :is(h2, h3, p) { display: none; }
+@media (max-width: 370px) { .lead-year, .lead-car { grid-column: 1 / -1; } }
 
 /* Form cards: same pattern as the main Mango $99 card (mango.getkoup.com), kept dark to
-   match this form's published dark GHL CSS (#1c1c1a). */
+   keep one look across the Mango form pages (#1c1c1a). */
 .form-card { padding: 29px 27px 20px; background: #1c1c1a; border: 1px solid #474740; border-top: 3px solid var(--orange); border-radius: 12px; box-shadow: 0 22px 70px #0006; color: #fff; }
 .form-card .card-topline { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 20px; }
 .form-card .card-topline > span:first-child { color: #bfbfb7; font-size: 8px; font-weight: 800; letter-spacing: .07em; }
 .form-card .offer-pill { flex-shrink: 0; padding: 4px 7px; border-radius: 4px; background: #3a2a18; color: #ffb066; font-size: 9px; font-weight: 800; white-space: nowrap; }
 .form-card h2, .form-card h3 { font-size: 31px; line-height: 1.15; letter-spacing: -.04em; }
 .form-card > p { margin-top: 9px; color: #bfbfb7; font-size: 12px; line-height: 1.65; }
-.form-card .form-slot { margin-top: 22px; }
 .form-card .card-call { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 46px; margin: 16px 0 17px; padding: 10px 12px; border: 1px solid #ffffff38; border-radius: 6px; color: #ffbd7d; font-size: 12px; font-weight: 800; text-decoration: none; }
 .form-card .card-call .call-number { white-space: nowrap; }
 .form-card .card-call .call-arrow { margin-left: 2px; font-size: 20px; font-weight: 400; line-height: 1; }
