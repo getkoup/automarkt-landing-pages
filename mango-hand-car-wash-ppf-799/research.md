@@ -4,7 +4,7 @@
 - Client: Mango Hand Car Wash, 6166 Westheimer Rd, Houston, TX 77057. Phone (346) 347-2866 (`tel:+13463472866`).
 - Google: 4.7 / 5 from 442 reviews (checked November 3, 2026, same figure as the other Mango pages). Listing: https://share.google/qQOD1Eu1YHwjxboAc
 - **Offer source:** six ads supplied by the user on 2026-12-30 (https://f.io/_UZ1TFr2, `T2_MAN_AD_653_1` and `T2_MAN_AD_654` to `658`). On-screen box in all six: "HOLIDAY SPECIAL / HOOD AND FRONT BUMPER PPF / ONLY FOR $799".
-- The page shows **$799 for two panels: front hood and front bumper**. The ads give no regular price, so there is no crossed-out price or savings figure.
+- The page shows **$799 for two panels: front hood and front bumper**. **Regular price $1,200, crossed out, $401 saved** (supplied by the user 2026-12-30; the ads do not mention it). No per-panel prices were supplied, so rows say "Included".
 - Audience: Houston drivers, including people who just bought a car (ad 656).
 - CTA: own form (name, phone, year, make and model) in the hero and lower cards, plus call links. See `tracking.md`.
 
@@ -19,7 +19,7 @@
 - Shared middle, 656 to 658: "You still see your original paint, but now there's a layer of film between it and the road debris."
 
 ## Structure and copy
-- Copied from `mango-hand-car-wash-ppf-1299` (nothing is shared). Same sections, with the price breakdown reduced to the two panels and one price.
+- Copied from `mango-hand-car-wash-ppf-1299` (nothing is shared). Same sections and price elements (user request 2026-12-30): crossed-out price, total, savings, countdown and "Why does it say" FAQ.
 - Wording rule (user, 2026-11-25): never write bare "PPF" in page copy; write "Paint Protection Film (PPF)".
 - Film facts (self-healing, virtually invisible, 5 to 10 years, removable, prep steps, computer-cut film, Houston road hazards) come from https://mangohandcarwash.com/paint-protection-film-houston-tx/, fetched 2026-11-25 for the $1,299 page.
 
