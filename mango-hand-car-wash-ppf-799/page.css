@@ -534,7 +534,7 @@ address { font-style: normal; line-height: 1.7; }
 .car-banner img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: 50% 60%; }
 @media (max-width: 760px) { .car-banner { margin-bottom: 12px; } .car-banner img { aspect-ratio: 16 / 9; } }
 
-/* Price breakdown: no per-panel prices were supplied, so rows say "Included". */
+/* Price breakdown: both panels share one $1,200 total, so rows say "Included". */
 .value-rows .value-included { color: #ffbd7d; font-family: var(--font-body); font-size: 13px; font-weight: 600; }
 .value-rows .value-saving { padding-top: 0; border-bottom: 0; }
 .value-rows .value-saving dt { color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
@@ -544,6 +544,12 @@ address { font-style: normal; line-height: 1.7; }
 @media (max-width: 760px) { .value-rows .value-price dd { font-size: clamp(44px, 14vw, 60px); } }
 
 @media (max-width: 370px) { .daylight-copy .special-offer > strong { font-size: 62px; } .daylight-copy .special-offer > span { letter-spacing: .1em; } }
+
+/* Lower list: crossed-out total. */
+.quote-total { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 12px; }
+.hero-includes .quote-total > span { color: #bfbfb7; font-size: 11px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
+.quote-total s { position: relative; color: #bfbfb7; font-family: var(--font-heading); font-size: 24px; font-weight: 400; line-height: 1; text-decoration: none; }
+.quote-total s::after { content: ''; position: absolute; left: -6%; right: -6%; top: 50%; height: 3px; border-radius: 2px; background: var(--orange); transform: rotate(-9deg); }
 
 /* What's included: one photo per panel, stacked beside the list. */
 .panel-photos { display: grid; grid-template-rows: 1fr 1fr; gap: 3px; min-width: 0; }

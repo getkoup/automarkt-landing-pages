@@ -16,12 +16,28 @@
   }));
   document.querySelectorAll(singles).forEach(element => delays.set(element, 0));
 
+  // The $799 in the price breakdown counts down from the $1,200 total as it appears.
+  const money = amount => `$${amount.toLocaleString('en-US')}`;
+  const countDown = (element, delay) => {
+    const from = 1200, to = 799, duration = 1100;
+    let start;
+    element.textContent = money(from);
+    const step = now => {
+      start ??= now;
+      const t = Math.min(1, (now - start) / duration);
+      element.textContent = money(Math.round(from + (to - from) * (1 - (1 - t) ** 3)));
+      if (t < 1) requestAnimationFrame(step);
+    };
+    setTimeout(() => requestAnimationFrame(step), delay + 250);
+  };
+
   const reveals = new IntersectionObserver(entries => {
     for (const { isIntersecting, target } of entries) {
       if (!isIntersecting) continue;
       reveals.unobserve(target);
       const delay = delays.get(target) || 0;
       target.classList.add('in');
+      if (target.matches('.value-price')) countDown(target.querySelector('dd'), delay);
       // Hand the element back to its normal styles (hover effects) once the entrance is done.
       setTimeout(() => { target.removeAttribute('data-reveal'); target.style.removeProperty('--d'); }, delay + 1300);
     }
