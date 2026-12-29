@@ -40,6 +40,13 @@
   status = 200
   force = true
 
+# $799 Hood + Front Bumper PPF (Meta) lives in its own Netlify project.
+[[redirects]]
+  from = "/799-ppf/*"
+  to = "https://mango-hand-car-wash-ppf-799.netlify.app/:splat"
+  status = 200
+  force = true
+
 # $399 10-Year Ceramic Coating (Meta) lives in its own Netlify project.
 [[redirects]]
   from = "/cc-399/*"
