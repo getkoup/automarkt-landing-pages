@@ -1,0 +1,35 @@
+// Content stays visible without JavaScript. Motion only adds optional entrances:
+// elements below the first screen get [data-reveal] (hidden by page.css only when motion is
+// allowed) and ".in" when they scroll into view. Grid children are staggered.
+(() => {
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (calm || !('IntersectionObserver' in window)) return;
+  const fold = window.innerHeight * 0.92;
+  const groups = ['.studio-trust > div', '.process-list > li', '.benefit-grid > .benefit', '.value-rows > div',
+    '.why-grid > .reason', '.portfolio-grid > figure', '.faq-list > details'];
+  const singles = '.section-heading, .panel-photos > figure, .studio-copy > .eyebrow, .studio-copy > h2, ' +
+    '.studio-copy > .hero-buttons, .value-card > .button, .quote-copy, .quote-actions, .review-stage';
+  const delays = new Map();
+  groups.forEach(selector => document.querySelectorAll(selector).forEach(element => {
+    const index = [...element.parentElement.children].indexOf(element);
+    delays.set(element, Math.min(index, 6) * 90);
+  }));
+  document.querySelectorAll(singles).forEach(element => delays.set(element, 0));
+
+  const reveals = new IntersectionObserver(entries => {
+    for (const { isIntersecting, target } of entries) {
+      if (!isIntersecting) continue;
+      reveals.unobserve(target);
+      const delay = delays.get(target) || 0;
+      target.classList.add('in');
+      // Hand the element back to its normal styles (hover effects) once the entrance is done.
+      setTimeout(() => { target.removeAttribute('data-reveal'); target.style.removeProperty('--d'); }, delay + 1300);
+    }
+  }, { threshold: 0.12, rootMargin: '0px 0px -5% 0px' });
+  for (const [element, delay] of delays) {
+    if (element.getBoundingClientRect().top < fold) continue;   // already on screen: leave as is
+    element.setAttribute('data-reveal', '');
+    if (delay) element.style.setProperty('--d', `${delay}ms`);
+    reveals.observe(element);
+  }
+})();
