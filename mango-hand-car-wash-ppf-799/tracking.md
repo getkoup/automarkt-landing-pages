@@ -1,6 +1,8 @@
 # Mango $799 Hood + Front Bumper PPF: tracking and lead capture
 
-- **No tracking installed.** No Google Ads, GTM, GA or Meta pixel on this page; none was supplied. The shared thank-you page carries its own Google tags (`AW-17824235340`, `GTM-NWR5JN89`), so those load after a lead.
+- **Meta Pixel `861708163241145`** ("Mango Hand Carwash" in Mango's Meta business; added 2026-12-30 at the user's request; the same Mango pixel as the cc-399 page). Base code at the end of `<head>` sends `PageView`. `lead-form.js` sends `Lead` once the form is accepted, then waits 0.6 s before the redirect so the event gets out. Entries that fill the hidden spam field do not send `Lead`.
+- `Lead` is sent from this page, not the thank-you page, because the shared thank-you page also serves the Google Ads pages.
+- No Google Ads, GTM or GA on this page. The shared thank-you page carries its own Google tags (`AW-17824235340`, `GTM-NWR5JN89`), so those load after a lead.
 
 ## Own form
 - `lead-form.js` posts full name, phone, year, and make and model to `api/lead`, the Netlify function `netlify/functions/lead.mjs`.

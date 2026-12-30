@@ -7,6 +7,7 @@
     name: 'Please enter your name.', phone: 'Please enter a valid phone number.',
     year: 'Please choose your vehicle year.', car: 'Please enter the make and model.',
   };
+  const LEAD_WAIT = 600;   // ms for the Meta Pixel to send its Lead event before the page changes
   const newest = new Date().getFullYear() + 1;
 
   document.querySelectorAll('form.lead-form').forEach(form => {
@@ -44,7 +45,14 @@
         result = await response.json();
       } catch { /* handled below */ }
 
-      if (result?.ok) return location.assign(THANK_YOU);
+      if (result?.ok) {
+        // The thank-you page is shared with the Google Ads pages, so the Lead event is sent from here.
+        if (window.fbq && !data.website) {
+          window.fbq('track', 'Lead');
+          await new Promise(resolve => setTimeout(resolve, LEAD_WAIT));
+        }
+        return location.assign(THANK_YOU);
+      }
       sending = false;
       button.disabled = false;
       button.textContent = button.dataset.label;
